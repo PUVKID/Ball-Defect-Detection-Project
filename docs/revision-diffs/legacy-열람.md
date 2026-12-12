@@ -1,7 +1,10 @@
 # 차수 전체 비교
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
 | 부분 | 시작 자료 | 읽기 |
-| --- | --- | --- |
+| ---: | :--- | :---: |
 | 1 / 267 | 이전 부분에 이어지는 비교 | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/legacy-%EC%97%B4%EB%9E%8C_8714f4a5/%EB%B9%84%EA%B5%90_001.md) |
 | 2 / 267 | 이전 도커 실험/불량검출실험/runs/detect/yolo_runs/ball_detect/args.yaml | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/legacy-%EC%97%B4%EB%9E%8C_8714f4a5/%EB%B9%84%EA%B5%90_002.md) |
 | 3 / 267 | 이전 도커 실험/불량검출실험/runs/detect/yolo_runs/ball_detect_gaussian_blur__max____noise_80_506a732c_n80_cv5f0_grp_os6_e30_tf1_sz1280_v0.1/args.yaml | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/legacy-%EC%97%B4%EB%9E%8C_8714f4a5/%EB%B9%84%EA%B5%90_003.md) |

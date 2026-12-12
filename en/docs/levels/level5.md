@@ -6,6 +6,11 @@
 
 # Ball Defect Detection · Level 5 — Expert
 
-Review duplicate groups across splits and evaluate noise levels separately. A gain averaged over the dataset can conceal failures on the smallest objects.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Review duplicate groups across splits and evaluate noise levels separately.**
+
+A gain averaged over the dataset can conceal failures on the smallest objects.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)

@@ -6,6 +6,11 @@
 
 # Ball Defect Detection · Level 1 — Beginner
 
-Can the detector still find a ball when it covers only a few pixels? Start with a missed detection and inspect the original frame.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Can the detector still find a ball when it covers only a few pixels?**
+
+Start with a missed detection and inspect the original frame.
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)

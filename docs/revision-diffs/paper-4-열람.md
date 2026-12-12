@@ -1,7 +1,10 @@
 # 차수 전체 비교
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
 | 부분 | 시작 자료 | 읽기 |
-| --- | --- | --- |
+| ---: | :--- | :---: |
 | 1 / 3 | 원본작업자료/논문/4차/work/evidence/build_audit_report.py | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/paper-4-%EC%97%B4%EB%9E%8C_a234b520/%EB%B9%84%EA%B5%90_001.md) |
 | 2 / 3 | 원본작업자료/논문/4차/work/evidence/notebook_cell_32.py | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/paper-4-%EC%97%B4%EB%9E%8C_a234b520/%EB%B9%84%EA%B5%90_002.md) |
 | 3 / 3 | 원본작업자료/논문/4차/work/evidence/notebook_cell_72.py | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/paper-4-%EC%97%B4%EB%9E%8C_a234b520/%EB%B9%84%EA%B5%90_003.md) |

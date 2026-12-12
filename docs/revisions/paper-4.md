@@ -12,21 +12,23 @@
 읽기 수준 · [LEVEL 1](#user-content-reading-level-1) · [LEVEL 2](#user-content-reading-level-2) · [LEVEL 3](#user-content-reading-level-3) · [LEVEL 4](#user-content-reading-level-4) · [LEVEL 5](#user-content-reading-level-5)
 
 <details open>
-<summary>LEVEL 1 · Beginner — 목적과 동작부터</summary>
+<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
 <a id="semantic-local-paper-4-level-1"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
-| 변경 | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
-| 조건 | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
-| 동작 | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
-| 결과 | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
+| :---: | :--- |
+| **목적** | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
+| **변경** | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
+| **조건** | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
+| **동작** | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
+| **결과** | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
 
 ### LEVEL 1·10개 검토 항목과 제출 준비의 구분
 
@@ -37,7 +39,7 @@
 뒤 차수의 변경을 이 단계에서 이미 완료한 일로 바꾸지 않습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-1-row-1"></a> 당시의 대상·조건 | check_review.py는 10 항목과 원고·근거 해시, 단일 16 조건 8000 행/반복 39 조건 19500 행의 영상별 결과를 대조합니다. 500 영상·368 그룹·154 유사 쌍과 외부 중복 0/내부 9~20 그룹도 확인 조건입니다. |
 | <a id="layout18-table-1-row-2"></a> 사용·확인·한계 | paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가를 구분합니다.<br>약 96dpi HWP 그림·이중 반올림·전체렌더 범위는 별도 확인이고, 검사 통과가 제출 승인이나 새 성능은 아닙니다. |
 
@@ -47,21 +49,23 @@
 </details>
 
 <details>
-<summary>LEVEL 2 · Explorer — 구성과 연결 원리</summary>
+<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
 <a id="semantic-local-paper-4-level-2"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
-| 변경 | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
-| 조건 | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
-| 동작 | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
-| 결과 | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
+| :---: | :--- |
+| **목적** | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
+| **변경** | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
+| **조건** | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
+| **동작** | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
+| **결과** | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
 
 ### LEVEL 2·10개 검토 항목과 제출 준비의 구분
 
@@ -72,7 +76,7 @@
 각 산출물이 연구·계산·설명 중 어느 역할인지 나누면 차수의 의미가 분명해집니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-6-row-1"></a> 당시의 대상·조건 | check_review.py는 10 항목과 원고·근거 해시, 단일 16 조건 8000 행/반복 39 조건 19500 행의 영상별 결과를 대조합니다. 500 영상·368 그룹·154 유사 쌍과 외부 중복 0/내부 9~20 그룹도 확인 조건입니다. |
 | <a id="layout18-table-6-row-2"></a> 사용·확인·한계 | paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가를 구분합니다.<br>약 96dpi HWP 그림·이중 반올림·전체렌더 범위는 별도 확인이고, 검사 통과가 제출 승인이나 새 성능은 아닙니다. |
 
@@ -82,21 +86,23 @@
 </details>
 
 <details>
-<summary>LEVEL 3 · Practitioner — 준비·실행·결과 확인</summary>
+<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
 <a id="semantic-local-paper-4-level-3"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
-| 변경 | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
-| 조건 | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
-| 동작 | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
-| 결과 | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
+| :---: | :--- |
+| **목적** | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
+| **변경** | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
+| **조건** | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
+| **동작** | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
+| **결과** | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
 
 ### LEVEL 3·10개 검토 항목과 제출 준비의 구분
 
@@ -107,7 +113,7 @@
 필요한 입력이 없으면 실행/검토를 완료했다고 보고하지 않습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-11-row-1"></a> 당시의 대상·조건 | check_review.py는 10 항목과 원고·근거 해시, 단일 16 조건 8000 행/반복 39 조건 19500 행의 영상별 결과를 대조합니다. 500 영상·368 그룹·154 유사 쌍과 외부 중복 0/내부 9~20 그룹도 확인 조건입니다. |
 | <a id="layout18-table-11-row-2"></a> 사용·확인·한계 | paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가를 구분합니다.<br>약 96dpi HWP 그림·이중 반올림·전체렌더 범위는 별도 확인이고, 검사 통과가 제출 승인이나 새 성능은 아닙니다. |
 
@@ -117,21 +123,23 @@
 </details>
 
 <details>
-<summary>LEVEL 4 · Advanced — 구현·설계·실패 처리</summary>
+<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
 <a id="semantic-local-paper-4-level-4"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
-| 변경 | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
-| 조건 | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
-| 동작 | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
-| 결과 | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
+| :---: | :--- |
+| **목적** | 새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. |
+| **변경** | 3차/최종 원고와 실험 근거를 대조한 단계입니다.<br>새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다. |
+| **조건** | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
+| **동작** | 1. check_review.py의 ROOT와 처음 읽는 입력 목록을 확인합니다. |
+| **결과** | 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.<br>도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다. |
 
 ### LEVEL 4·10개 검토 항목과 제출 준비의 구분
 
@@ -142,7 +150,7 @@
 약 96dpi HWP 그림·이중 반올림·전체렌더 범위는 별도 확인이고, 검사 통과가 제출 승인이나 새 성능은 아닙니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-16-row-1"></a> 당시의 대상·조건 | check_review.py는 10 항목과 원고·근거 해시, 단일 16 조건 8000 행/반복 39 조건 19500 행의 영상별 결과를 대조합니다. 500 영상·368 그룹·154 유사 쌍과 외부 중복 0/내부 9~20 그룹도 확인 조건입니다. |
 | <a id="layout18-table-16-row-2"></a> 사용·확인·한계 | paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가를 구분합니다.<br>약 96dpi HWP 그림·이중 반올림·전체렌더 범위는 별도 확인이고, 검사 통과가 제출 승인이나 새 성능은 아닙니다. |
 
@@ -152,9 +160,11 @@
 </details>
 
 <details>
-<summary>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</summary>
+<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -169,7 +179,7 @@
 독립적인 성능 재현·공개 승인·새 실험 완료로 확대하지 않습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-21-row-1"></a> 당시의 대상·조건 | check_review.py는 10 항목과 원고·근거 해시, 단일 16 조건 8000 행/반복 39 조건 19500 행의 영상별 결과를 대조합니다. 500 영상·368 그룹·154 유사 쌍과 외부 중복 0/내부 9~20 그룹도 확인 조건입니다. |
 | <a id="layout18-table-21-row-2"></a> 사용·확인·한계 | paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가를 구분합니다.<br>약 96dpi HWP 그림·이중 반올림·전체렌더 범위는 별도 확인이고, 검사 통과가 제출 승인이나 새 성능은 아닙니다. |
 
@@ -187,6 +197,8 @@
 
 <a id="-이-단계에서-하는-일"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 연구 목적
 
 check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반복 결과의 지표, 분할 중복과 그림의 표시 정밀도 등을 확인합니다.
@@ -197,10 +209,12 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 
 <a id="-주요-기능과-처리-방식"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 방법과 구현
 
 | 구성 | 실제 역할 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-22-row-1"></a> 원문 결합 | 원고 SHA와 입력·근거 파일 해시를 대조합니다. |
 | <a id="layout18-table-22-row-2"></a> 결과 계산 | 단일 16 조건 8000 행·반복 39 조건 19500 행의 영상별 결과를 집계하는 조건이 있습니다. |
 | <a id="layout18-table-22-row-3"></a> 분할 점검 | 500 영상·368 유사 그룹·154 유사 쌍, 외부 중복 0 과 내부 9~20 그룹 중복을 확인하는 조건을 포함합니다. |
@@ -211,43 +225,51 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 
 <a id="-입력--처리--출력"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 입력 | 처리 | 출력 |
-| --- | --- | --- |
-| 원고·결과·점검 JSON | 해시와 항목 구성 확인 | 근거가 연결된 점검 항목 |
-| 영상별 CSV | 지표·평균·표준편차 재계산 | 원고 표와 원정밀도 차이 |
-| 그림·서술 | 표시·해상도·문장 대조 | 주의·수정 필요·확인 범위 |
+| :--- | :--- | :--- |
+| **원고·결과·점검 JSON** | 해시와 항목 구성 확인 | 근거가 연결된 점검 항목 |
+| **영상별 CSV** | 지표·평균·표준편차 재계산 | 원고 표와 원정밀도 차이 |
+| **그림·서술** | 표시·해상도·문장 대조 | 주의·수정 필요·확인 범위 |
 
 <a name="files"></a>
 
 <a id="-파일과-핵심-처리"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 파일별 역할
 
 | 파일 | 이용 방법 |
-| --- | --- |
-| [논문/4차/tools/check_review.py](../../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools/check_review.py) | 처리 함수와 실행 조건 |
-| [작성·게재 상태](../%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md) | **원고 비공개** · 작성·게재 상태 확인 |
+| :--- | :--- |
+| **[논문/4차/tools/check_review.py](../../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools/check_review.py)** | 처리 함수와 실행 조건 |
+| **[작성·게재 상태](../%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)** | **원고 비공개** · 작성·게재 상태 확인 |
 
 <a id="-함수셀로-찾아가기"></a>
 
 ### 관련 함수와 셀
 
-관련 함수와 셀을 파일별로 정리했습니다. 실행 전 설정과 호출 순서, 출력 경로를 확인하세요.
+**관련 함수와 셀을 파일별로 정리했습니다.**
+
+실행 전 설정과 호출 순서, 출력 경로를 확인하세요.
 
 | 파일 | 핵심 정의 |
-| --- | --- |
-| [논문/4차/tools/check_review.py](../../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools/check_review.py) | 소스: `rows` |
+| :--- | :--- |
+| **[논문/4차/tools/check_review.py](../../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools/check_review.py)** | 소스: `rows` |
 
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실행 환경과 설정
 
 | 항목 | 조건·기본값 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-26-row-1"></a> 도구 | Python·NumPy와 CSV/JSON |
 | <a id="layout18-table-26-row-2"></a> 입력 | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
 | <a id="layout18-table-26-row-3"></a> 역할 | 입력 자료의 근거와 완결성을 대조 |
@@ -256,6 +278,8 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 <a name="usage"></a>
 
 <a id="-준비와-사용-순서"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 순서
 
@@ -268,9 +292,13 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 
 <a id="-결과를-읽는-방법"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 결과와 해석
 
-도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다. 도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다.
+**도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다.**
+
+도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다.
 
 특히 원고 그림의 이중 반올림과 HWP 내장 그림 약 96dpi, 전체 문서 렌더 확인 범위가 별도 항목으로 연결됩니다. 이 단계의 발견과 현재 원고의 상태는 직전 비교와 함께 읽습니다.
 
@@ -278,31 +306,37 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 의존 자료 | 스크립트 외의 audit·근거 JSON·원고·결과 원자료가 필요합니다. |
-| 평가 누수 | 외부 그룹 분리와 내부 train/val 그룹 중복을 별개로 확인합니다. |
-| 원고 보존 | 발견한 차이를 숨기거나 원고 숫자를 임의 수정하는 도구가 아닙니다. |
+| :---: | :--- |
+| **의존 자료** | 스크립트 외의 audit·근거 JSON·원고·결과 원자료가 필요합니다. |
+| **평가 누수** | 외부 그룹 분리와 내부 train/val 그룹 중복을 별개로 확인합니다. |
+| **원고 보존** | 발견한 차이를 숨기거나 원고 숫자를 임의 수정하는 도구가 아닙니다. |
 
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 직전 단계와 비교
 
-3차/최종 원고와 실험 근거를 대조한 단계입니다. 새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다.
+**3차/최종 원고와 실험 근거를 대조한 단계입니다.**
+
+새 원고·모델 학습이 아니라 수치·표현·그림 조건을 점검하는 기능으로 구분합니다.
 
 [직전 단계 전체 비교·구성](../revision-diffs/paper-4-%EC%97%B4%EB%9E%8C.md) · [전체 파일 크기·해시](../revision-manifests/paper-4.json)
 
 <details>
-<summary>이 단계의 파일 기록과 전체 해시</summary>
+<summary><strong>이 단계의 파일 기록과 전체 해시</strong></summary>
 
 아래 내용는 해당 단계가 기록될 당시의 파일 정보입니다. 현재 첨부는 [프로젝트 자료 안내](../PAPERS.md)에서 확인할 수 있습니다.
 
 | 파일 | 종류 | 바이트 | SHA-256 |
-| --- | --- | --- | --- |
+| :--- | :--- | ---: | :--- |
 | <a id="layout18-table-28-row-1"></a> [논문/4차/tools/check_review.py](../../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools/check_review.py) | .py | 9435 | `4279a2748567df1bbc899cb17ae2673df9d8912748e78d465a9d254e3c117d3c` |
 | <a id="layout18-table-28-row-2"></a> [원본작업자료/논문/4차/work/main_layout_inspect.py](../../%EC%9B%90%EB%B3%B8%EC%9E%91%EC%97%85%EC%9E%90%EB%A3%8C/%EB%85%BC%EB%AC%B8/4%EC%B0%A8/work/main_layout_inspect.py) | .py | 4217 | `b2507d2b88667f60dc0f99346f0037d76c989869f2ada7025f91a88ffda2f033` |
 | <a id="layout18-table-28-row-3"></a> [원본작업자료/논문/4차/work/evidence/build_audit_report.py](../../%EC%9B%90%EB%B3%B8%EC%9E%91%EC%97%85%EC%9E%90%EB%A3%8C/%EB%85%BC%EB%AC%B8/4%EC%B0%A8/work/evidence/build_audit_report.py) | .py | 22369 | `54e83b637fbd994d4a0c88fd07dd46b448f79be6035d212c11af2a3a7abad1bc` |

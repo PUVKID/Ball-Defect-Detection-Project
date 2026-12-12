@@ -1,5 +1,8 @@
 # 발표 자료 5차·실제 전체 비교
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
 기준 커밋 `c70d4e5629c3b8af330c80584ced90367a8afd03`와 이번 공개 자료의 실제 전체 변경입니다.
 
 텍스트는 공백·개행·주석을 포함한 줄 비교이고 바이너리는 바이트 수와 SHA-256 을 기록합니다.
@@ -9,40 +12,40 @@
 이 비교 문서와 이번 변경 기록 자체는 자기 참조를 피하기 위해 아래 내용 비교에서 제외하고, 최종 Git 전체 변경·manifest에는 포함합니다.
 
 | 구분 | 파일 | 바이트 | 이전 SHA-256 | 현재 SHA-256 |
-| --- | --- | ---: | --- | --- |
-| 수정 | `README.md` | 53,916 → 56,893 | `9badf199bd7a3bca1607089141f86d935d1d859e7019fc4337689def7be84004` | `a1b897d74b9b9b5e05b0714ebec27ad6ea16662f958850d4abc43066370cd616` |
-| 수정 | `docs/PAPERS.md` | 1,916 → 2,844 | `c226e29966a6c0f9a54dfbdf0322df257057d951a056e1bcc520bc7d97811b4b` | `2ddd9135af7e3ba6041549ed95d9bdb211bb161d783d9c0316ca73e65e195d4a` |
-| 수정 | `docs/REVISION_INDEX.md` | 7,444 → 7,718 | `d17dff86ec95f97590e99e0181013687fa20cc5f3cc51b1a6413a206057ab8f3` | `8210308a9ce42b07c34052edf2ac1945813000d01835df1e5fd1a0d64b971da5` |
-| 수정 | `docs/latest/ball-complete-talk-script.md` | 2,749 → 3,230 | `19f49f4c2c5147a3576957ed9843a00942b7db3ec40a881290519b21b261face` | `b5e101580bc29e0eb37c04e8fd8c6621699846268ad94269ce16cfc70a5e7ef4` |
-| 수정 | `docs/latest/ball-conference-presentation.md` | 3,338 → 3,918 | `e5883c5c15106b737dfadf598b4580eab024f2a5b266fd8834c54298ed179264` | `0b044b01eabdee8ae3099cc532439ca44c81d137b054a879bfa09721b0f03668` |
-| 수정 | `docs/latest/ball-yolov8n-filter-paper.md` | 3,418 → 3,997 | `054eca06f877ebfda05f988c2c9a3265f679f81430adddff624af53bd1a89332` | `39b7da8e4417deba632ff48f013c3fcd13367fe701bc246bc080e92f819b7fa5` |
-| 추가 | `docs/revisions/talk-5.md` | 0 → 11,686 | `없음` | `6194ab88bc980a93ca03200f5cafcbd0bebf3a97b6273e507574332c7569feca` |
-| 수정 | `docs/읽기안내/레벨1.md` | 74,425 → 77,479 | `bfaf24fe4804bfd33cd5ccd07eb60cb5c8dc305d4dc5a42f6af0698f9dce459e` | `9e4049ed1c68c8b8920f28acbfc88e21548d05a7f55ab23ecdd41b1230f392e7` |
-| 수정 | `docs/읽기안내/레벨2.md` | 74,130 → 77,114 | `8f98e2f9ffa5870e314422389f20975b25ac639be3df980cf0f934e39d300fac` | `6081612a66721605475e733273092e27f18ae987f85c1c8f6c4523295010fdd5` |
-| 수정 | `docs/읽기안내/레벨3.md` | 74,386 → 77,278 | `3523dd3401527159f587bb3975293c71dc5dcd19a0f6b558b2bc9abd83fa405d` | `8662cec040ef91e902178933a360b4e3e32869262489970de88e21c26761ef35` |
-| 수정 | `docs/읽기안내/레벨4.md` | 74,558 → 77,466 | `dd9e04e87fd72586f0a284cb6a690c399e303c57161f3e24b277ff7fd0c39df4` | `fe0d1d4af8cabf79c70f72a42f66090b40a02f962f4aa35d92f098f973af1e78` |
-| 수정 | `docs/읽기안내/레벨5.md` | 74,674 → 77,735 | `db4033db14e7be8d717f1a56d5ffb67d2a74f8b4396d36e9fb2b225958d19000` | `51c6ea14e9b7d4627aa84d250900f2d33033604e60e420362a818d332bf20c45` |
-| 추가 | `발표자료/3차/결과/추계학술대회_10분발표.pdf` | 0 → 4,071,884 | `없음` | `2c418f9bea55f538b0fe94c1c6b5f0b6ef9ceaebf17fffa8c9ae540f3e9d802c` |
-| 추가 | `발표자료/3차/결과/추계학술대회_10분발표.pptx` | 0 → 22,926,957 | `없음` | `45d6582f1f77fde70fea519d2dd573f3aec03b4c78f09388da8b46732900441a` |
-| 추가 | `발표자료/5차/10분_발표대본.pdf` | 0 → 127,231 | `없음` | `e548940bd121dc188a5ae6d764554cb93b8c80adde32d6e052e19720d4462037` |
-| 추가 | `발표자료/5차/README.md` | 0 → 1,126 | `없음` | `2c097469b4f1cc4a82bfe62722af927ddde5a8de836f49f8fafe5e6bd4eab12f` |
-| 추가 | `발표자료/5차/논문_정정안내.pdf` | 0 → 63,528 | `없음` | `5fe878e5683d9d2f96e16b54949a423da9343d3f52b7d7e03709bf015c0bdfd1` |
-| 추가 | `발표자료/5차/발표연습_질문지.pdf` | 0 → 66,538 | `없음` | `9d5da301dc801d4f6695cb13f28b5a2270b5e0b22f0bbaaa0a5b8e849f74aaa9` |
-| 추가 | `발표자료/5차/연구 이해와 발표 유의사항.pdf` | 0 → 95,765 | `없음` | `7c2a7fb6057f5a6946eae2ce05233dbff3ce781bdec9974ce5954b3b7a5d6ad9` |
-| 추가 | `발표자료/5차/예상 질문과 답변.pdf` | 0 → 108,311 | `없음` | `2fe4d3b010940bcb629e586f836be9e28a769eca7146ae7bb51ac160cca70b25` |
-| 추가 | `발표자료/5차/추계학술대회_최종발표.pdf` | 0 → 4,069,676 | `없음` | `4e21ac46fb5090b1ff9f6f54e7bd54220e3f59ad9d23e1aee21c5e634c859117` |
-| 추가 | `발표자료/5차/추계학술대회_최종발표.pptx` | 0 → 22,924,275 | `없음` | `9e4b17960a24b980a425d0bfe4d7f4928ec551745fece0c338245a72361aa793` |
-| 추가 | `발표자료/5차/필터변환_사진모음.pdf` | 0 → 16,730,622 | `없음` | `c4ce2c36032a51dccc86b16cb433934369cd772349aaf101ec9674a5437b9bf3` |
-| 수정 | `발표자료/최종/README.md` | 2,317 → 2,777 | `644616dbf2aefd229bc203134040bacb262b5d731c8ed708c13c074f172752ae` | `43b7d3c92a1d9f825147ad940584d2bab5a5649e4928fe163f4fe7467a5e69d1` |
-| 수정 | `발표자료/최종/추계학술대회_10분발표.pdf` | 4,071,884 → 4,069,676 | `2c418f9bea55f538b0fe94c1c6b5f0b6ef9ceaebf17fffa8c9ae540f3e9d802c` | `4e21ac46fb5090b1ff9f6f54e7bd54220e3f59ad9d23e1aee21c5e634c859117` |
-| 수정 | `발표자료/최종/추계학술대회_10분발표.pptx` | 22,926,957 → 22,924,275 | `45d6582f1f77fde70fea519d2dd573f3aec03b4c78f09388da8b46732900441a` | `9e4b17960a24b980a425d0bfe4d7f4928ec551745fece0c338245a72361aa793` |
+| :---: | :--- | :--- | :--- | :--- |
+| **수정** | `README.md` | 53,916 → 56,893 | `9badf199bd7a3bca1607089141f86d935d1d859e7019fc4337689def7be84004` | `a1b897d74b9b9b5e05b0714ebec27ad6ea16662f958850d4abc43066370cd616` |
+| **수정** | `docs/PAPERS.md` | 1,916 → 2,844 | `c226e29966a6c0f9a54dfbdf0322df257057d951a056e1bcc520bc7d97811b4b` | `2ddd9135af7e3ba6041549ed95d9bdb211bb161d783d9c0316ca73e65e195d4a` |
+| **수정** | `docs/REVISION_INDEX.md` | 7,444 → 7,718 | `d17dff86ec95f97590e99e0181013687fa20cc5f3cc51b1a6413a206057ab8f3` | `8210308a9ce42b07c34052edf2ac1945813000d01835df1e5fd1a0d64b971da5` |
+| **수정** | `docs/latest/ball-complete-talk-script.md` | 2,749 → 3,230 | `19f49f4c2c5147a3576957ed9843a00942b7db3ec40a881290519b21b261face` | `b5e101580bc29e0eb37c04e8fd8c6621699846268ad94269ce16cfc70a5e7ef4` |
+| **수정** | `docs/latest/ball-conference-presentation.md` | 3,338 → 3,918 | `e5883c5c15106b737dfadf598b4580eab024f2a5b266fd8834c54298ed179264` | `0b044b01eabdee8ae3099cc532439ca44c81d137b054a879bfa09721b0f03668` |
+| **수정** | `docs/latest/ball-yolov8n-filter-paper.md` | 3,418 → 3,997 | `054eca06f877ebfda05f988c2c9a3265f679f81430adddff624af53bd1a89332` | `39b7da8e4417deba632ff48f013c3fcd13367fe701bc246bc080e92f819b7fa5` |
+| **추가** | `docs/revisions/talk-5.md` | 0 → 11,686 | `없음` | `6194ab88bc980a93ca03200f5cafcbd0bebf3a97b6273e507574332c7569feca` |
+| **수정** | `docs/읽기안내/레벨1.md` | 74,425 → 77,479 | `bfaf24fe4804bfd33cd5ccd07eb60cb5c8dc305d4dc5a42f6af0698f9dce459e` | `9e4049ed1c68c8b8920f28acbfc88e21548d05a7f55ab23ecdd41b1230f392e7` |
+| **수정** | `docs/읽기안내/레벨2.md` | 74,130 → 77,114 | `8f98e2f9ffa5870e314422389f20975b25ac639be3df980cf0f934e39d300fac` | `6081612a66721605475e733273092e27f18ae987f85c1c8f6c4523295010fdd5` |
+| **수정** | `docs/읽기안내/레벨3.md` | 74,386 → 77,278 | `3523dd3401527159f587bb3975293c71dc5dcd19a0f6b558b2bc9abd83fa405d` | `8662cec040ef91e902178933a360b4e3e32869262489970de88e21c26761ef35` |
+| **수정** | `docs/읽기안내/레벨4.md` | 74,558 → 77,466 | `dd9e04e87fd72586f0a284cb6a690c399e303c57161f3e24b277ff7fd0c39df4` | `fe0d1d4af8cabf79c70f72a42f66090b40a02f962f4aa35d92f098f973af1e78` |
+| **수정** | `docs/읽기안내/레벨5.md` | 74,674 → 77,735 | `db4033db14e7be8d717f1a56d5ffb67d2a74f8b4396d36e9fb2b225958d19000` | `51c6ea14e9b7d4627aa84d250900f2d33033604e60e420362a818d332bf20c45` |
+| **추가** | `발표자료/3차/결과/추계학술대회_10분발표.pdf` | 0 → 4,071,884 | `없음` | `2c418f9bea55f538b0fe94c1c6b5f0b6ef9ceaebf17fffa8c9ae540f3e9d802c` |
+| **추가** | `발표자료/3차/결과/추계학술대회_10분발표.pptx` | 0 → 22,926,957 | `없음` | `45d6582f1f77fde70fea519d2dd573f3aec03b4c78f09388da8b46732900441a` |
+| **추가** | `발표자료/5차/10분_발표대본.pdf` | 0 → 127,231 | `없음` | `e548940bd121dc188a5ae6d764554cb93b8c80adde32d6e052e19720d4462037` |
+| **추가** | `발표자료/5차/README.md` | 0 → 1,126 | `없음` | `2c097469b4f1cc4a82bfe62722af927ddde5a8de836f49f8fafe5e6bd4eab12f` |
+| **추가** | `발표자료/5차/논문_정정안내.pdf` | 0 → 63,528 | `없음` | `5fe878e5683d9d2f96e16b54949a423da9343d3f52b7d7e03709bf015c0bdfd1` |
+| **추가** | `발표자료/5차/발표연습_질문지.pdf` | 0 → 66,538 | `없음` | `9d5da301dc801d4f6695cb13f28b5a2270b5e0b22f0bbaaa0a5b8e849f74aaa9` |
+| **추가** | `발표자료/5차/연구 이해와 발표 유의사항.pdf` | 0 → 95,765 | `없음` | `7c2a7fb6057f5a6946eae2ce05233dbff3ce781bdec9974ce5954b3b7a5d6ad9` |
+| **추가** | `발표자료/5차/예상 질문과 답변.pdf` | 0 → 108,311 | `없음` | `2fe4d3b010940bcb629e586f836be9e28a769eca7146ae7bb51ac160cca70b25` |
+| **추가** | `발표자료/5차/추계학술대회_최종발표.pdf` | 0 → 4,069,676 | `없음` | `4e21ac46fb5090b1ff9f6f54e7bd54220e3f59ad9d23e1aee21c5e634c859117` |
+| **추가** | `발표자료/5차/추계학술대회_최종발표.pptx` | 0 → 22,924,275 | `없음` | `9e4b17960a24b980a425d0bfe4d7f4928ec551745fece0c338245a72361aa793` |
+| **추가** | `발표자료/5차/필터변환_사진모음.pdf` | 0 → 16,730,622 | `없음` | `c4ce2c36032a51dccc86b16cb433934369cd772349aaf101ec9674a5437b9bf3` |
+| **수정** | `발표자료/최종/README.md` | 2,317 → 2,777 | `644616dbf2aefd229bc203134040bacb262b5d731c8ed708c13c074f172752ae` | `43b7d3c92a1d9f825147ad940584d2bab5a5649e4928fe163f4fe7467a5e69d1` |
+| **수정** | `발표자료/최종/추계학술대회_10분발표.pdf` | 4,071,884 → 4,069,676 | `2c418f9bea55f538b0fe94c1c6b5f0b6ef9ceaebf17fffa8c9ae540f3e9d802c` | `4e21ac46fb5090b1ff9f6f54e7bd54220e3f59ad9d23e1aee21c5e634c859117` |
+| **수정** | `발표자료/최종/추계학술대회_10분발표.pptx` | 22,926,957 → 22,924,275 | `45d6582f1f77fde70fea519d2dd573f3aec03b4c78f09388da8b46732900441a` | `9e4b17960a24b980a425d0bfe4d7f4928ec551745fece0c338245a72361aa793` |
 
 <details>
-<summary>전체 변경 줄과 바이너리 대조</summary>
+<summary><strong>전체 변경 줄과 바이너리 대조</strong></summary>
 
 
 | 부분 | 시작 자료 | 읽기 |
-| --- | --- | --- |
+| ---: | :--- | :---: |
 | 1 / 11 | b/README.md | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/talk-5_d523971c/%EB%B9%84%EA%B5%90_001.md) |
 | 2 / 11 | b/docs/PAPERS.md | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/talk-5_d523971c/%EB%B9%84%EA%B5%90_002.md) |
 | 3 / 11 | 이전 부분에 이어지는 비교 | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/talk-5_d523971c/%EB%B9%84%EA%B5%90_003.md) |

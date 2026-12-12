@@ -6,6 +6,11 @@
 
 # Ball Defect Detection · Level 2 — Explorer
 
-The filter changes the image presented to YOLOv8n. A brighter edge can help localize the ball or turn background noise into a false positive.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**The filter changes the image presented to YOLOv8n.**
+
+A brighter edge can help localize the ball or turn background noise into a false positive.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

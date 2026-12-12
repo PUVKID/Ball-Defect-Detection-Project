@@ -12,21 +12,23 @@
 읽기 수준 · [LEVEL 1](#user-content-reading-level-1) · [LEVEL 2](#user-content-reading-level-2) · [LEVEL 3](#user-content-reading-level-3) · [LEVEL 4](#user-content-reading-level-4) · [LEVEL 5](#user-content-reading-level-5)
 
 <details open>
-<summary>LEVEL 1 · Beginner — 목적과 동작부터</summary>
+<summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
 <a id="semantic-local-paper-5-level-1"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
-| 변경 | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
-| 조건 | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
-| 동작 | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
-| 결과 | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
+| :---: | :--- |
+| **목적** | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
+| **변경** | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
+| **조건** | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
+| **동작** | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
+| **결과** | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
 
 ### LEVEL 1 · 저장 결과를 다시 그리는 경로
 
@@ -37,7 +39,7 @@
 뒤 차수의 변경을 이 단계에서 이미 완료한 일로 바꾸지 않습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-1-row-1"></a> 당시의 대상·조건 | paper_filter_figures.py는 저장 CSV에서 논문 그림 3개를 만들고 reference_plot_style.py는 글꼴·색·막대·레이블 배치를 공통 처리합니다. |
 | <a id="layout18-table-1-row-2"></a> 사용·확인·한계 | render_saved_figures.py는 JSON/CSV와 참조 노트북 그림 함수를 사용합니다.<br>입력 원자료 SHA를 연결해도 새 학습이 되는 것은 아니며 같은 결과의 재도표와 참조 코드 패키지 구성입니다. |
 
@@ -47,21 +49,23 @@
 </details>
 
 <details>
-<summary>LEVEL 2 · Explorer — 구성과 연결 원리</summary>
+<summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
 <a id="semantic-local-paper-5-level-2"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
-| 변경 | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
-| 조건 | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
-| 동작 | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
-| 결과 | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
+| :---: | :--- |
+| **목적** | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
+| **변경** | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
+| **조건** | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
+| **동작** | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
+| **결과** | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
 
 ### LEVEL 2 · 저장 결과를 다시 그리는 경로
 
@@ -72,7 +76,7 @@
 각 산출물이 연구·계산·설명 중 어느 역할인지 나누면 차수의 의미가 분명해집니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-6-row-1"></a> 당시의 대상·조건 | paper_filter_figures.py는 저장 CSV에서 논문 그림 3개를 만들고 reference_plot_style.py는 글꼴·색·막대·레이블 배치를 공통 처리합니다. |
 | <a id="layout18-table-6-row-2"></a> 사용·확인·한계 | render_saved_figures.py는 JSON/CSV와 참조 노트북 그림 함수를 사용합니다.<br>입력 원자료 SHA를 연결해도 새 학습이 되는 것은 아니며 같은 결과의 재도표와 참조 코드 패키지 구성입니다. |
 
@@ -82,21 +86,23 @@
 </details>
 
 <details>
-<summary>LEVEL 3 · Practitioner — 준비·실행·결과 확인</summary>
+<summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
 <a id="semantic-local-paper-5-level-3"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
-| 변경 | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
-| 조건 | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
-| 동작 | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
-| 결과 | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
+| :---: | :--- |
+| **목적** | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
+| **변경** | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
+| **조건** | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
+| **동작** | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
+| **결과** | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
 
 ### LEVEL 3 · 저장 결과를 다시 그리는 경로
 
@@ -107,7 +113,7 @@
 필요한 입력이 없으면 실행/검토를 완료했다고 보고하지 않습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-11-row-1"></a> 당시의 대상·조건 | paper_filter_figures.py는 저장 CSV에서 논문 그림 3개를 만들고 reference_plot_style.py는 글꼴·색·막대·레이블 배치를 공통 처리합니다. |
 | <a id="layout18-table-11-row-2"></a> 사용·확인·한계 | render_saved_figures.py는 JSON/CSV와 참조 노트북 그림 함수를 사용합니다.<br>입력 원자료 SHA를 연결해도 새 학습이 되는 것은 아니며 같은 결과의 재도표와 참조 코드 패키지 구성입니다. |
 
@@ -117,21 +123,23 @@
 </details>
 
 <details>
-<summary>LEVEL 4 · Advanced — 구현·설계·실패 처리</summary>
+<summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
 <a id="semantic-local-paper-5-level-4"></a>
 
 | 항목 | 이 차수의 내용 |
-| --- | --- |
-| 목적 | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
-| 변경 | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
-| 조건 | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
-| 동작 | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
-| 결과 | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
+| :---: | :--- |
+| **목적** | 보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. |
+| **변경** | 4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.<br>원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다. |
+| **조건** | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
+| **동작** | 1.<br>각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다. |
+| **결과** | 도표 재구성은 저장 결과의 표현을 바꾼 것입니다.<br>새 실험이나 별도 논문 성과로 세지 않습니다. |
 
 ### LEVEL 4 · 저장 결과를 다시 그리는 경로
 
@@ -142,7 +150,7 @@
 입력 원자료 SHA를 연결해도 새 학습이 되는 것은 아니며 같은 결과의 재도표와 참조 코드 패키지 구성입니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-16-row-1"></a> 당시의 대상·조건 | paper_filter_figures.py는 저장 CSV에서 논문 그림 3개를 만들고 reference_plot_style.py는 글꼴·색·막대·레이블 배치를 공통 처리합니다. |
 | <a id="layout18-table-16-row-2"></a> 사용·확인·한계 | render_saved_figures.py는 JSON/CSV와 참조 노트북 그림 함수를 사용합니다.<br>입력 원자료 SHA를 연결해도 새 학습이 되는 것은 아니며 같은 결과의 재도표와 참조 코드 패키지 구성입니다. |
 
@@ -152,9 +160,11 @@
 </details>
 
 <details>
-<summary>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</summary>
+<summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -169,7 +179,7 @@
 독립적인 성능 재현·공개 승인·새 실험 완료로 확대하지 않습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-21-row-1"></a> 당시의 대상·조건 | paper_filter_figures.py는 저장 CSV에서 논문 그림 3개를 만들고 reference_plot_style.py는 글꼴·색·막대·레이블 배치를 공통 처리합니다. |
 | <a id="layout18-table-21-row-2"></a> 사용·확인·한계 | render_saved_figures.py는 JSON/CSV와 참조 노트북 그림 함수를 사용합니다.<br>입력 원자료 SHA를 연결해도 새 학습이 되는 것은 아니며 같은 결과의 재도표와 참조 코드 패키지 구성입니다. |
 
@@ -187,18 +197,24 @@
 
 <a id="-이-단계에서-하는-일"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 연구 목적
 
-원고의 작성·서체별 변형은 같은 연구의 편집 이력입니다. 최종 전체 원고와 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 가능한 코드·집계표·그림·스타일 함수는 보존합니다.
+**원고의 작성·서체별 변형은 같은 연구의 편집 이력입니다.**
+
+최종 전체 원고와 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 가능한 코드·집계표·그림·스타일 함수는 보존합니다.
 
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 방법과 구현
 
 | 구성 | 실제 역할 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-22-row-1"></a> 논문 그림 | paper_filter_figures.py가 단일·복합·잡음 CSV에서 3개 논문용 그림을 구성합니다. |
 | <a id="layout18-table-22-row-2"></a> 스타일 함수 | reference_plot_style.py가 글꼴·색·막대·레이블·이웃 텍스트 배치를 공통 처리합니다. |
 | <a id="layout18-table-22-row-3"></a> 결과 재렌더 | render_saved_figures.py가 저장 JSON·CSV와 참조 노트북의 그림 함수를 이용합니다. |
@@ -209,22 +225,26 @@
 
 <a id="-입력--처리--출력"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 입력 | 처리 | 출력 |
-| --- | --- | --- |
-| 저장 결과 CSV·JSON | 조건별 수치 읽기 | 그림 입력 표 |
-| 수치와 참조 스타일 | 막대·잡음 비교·조합 비교 그림 작성 | PNG/PDF 그래프 |
-| 참조 노트북·보존 패키지 | 같은 결과의 전달 구성 | 도표·코드·집계표 |
+| :--- | :--- | :--- |
+| **저장 결과 CSV·JSON** | 조건별 수치 읽기 | 그림 입력 표 |
+| **수치와 참조 스타일** | 막대·잡음 비교·조합 비교 그림 작성 | PNG/PDF 그래프 |
+| **참조 노트북·보존 패키지** | 같은 결과의 전달 구성 | 도표·코드·집계표 |
 
 <a name="files"></a>
 
 <a id="-파일과-핵심-처리"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 파일별 역할
 
 | 파일 | 이용 방법 |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-24-row-1"></a> [논문/5차/원고변형/paper_filter_figures.py](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%9B%90%EA%B3%A0%EB%B3%80%ED%98%95/paper_filter_figures.py) | 처리 함수와 실행 조건 |
 | <a id="layout18-table-24-row-2"></a> [논문/5차/원고변형/reference_plot_style.py](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%9B%90%EA%B3%A0%EB%B3%80%ED%98%95/reference_plot_style.py) | 처리 함수와 실행 조건 |
 | <a id="layout18-table-24-row-3"></a> [논문/5차/원고변형/render_saved_figures.py](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%9B%90%EA%B3%A0%EB%B3%80%ED%98%95/render_saved_figures.py) | 처리 함수와 실행 조건 |
@@ -235,10 +255,12 @@
 
 ### 관련 함수와 셀
 
-관련 함수와 셀을 파일별로 정리했습니다. 실행 전 설정과 호출 순서, 출력 경로를 확인하세요.
+**관련 함수와 셀을 파일별로 정리했습니다.**
+
+실행 전 설정과 호출 순서, 출력 경로를 확인하세요.
 
 | 파일 | 핵심 정의 |
-| --- | --- |
+| :--- | :--- |
 | <a id="layout18-table-25-row-1"></a> [논문/5차/원고변형/paper_filter_figures.py](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%9B%90%EA%B3%A0%EB%B3%80%ED%98%95/paper_filter_figures.py) | 소스: `verify_paper_typography` · `make_paper_filter_figures` |
 | <a id="layout18-table-25-row-2"></a> [논문/5차/원고변형/reference_plot_style.py](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%9B%90%EA%B3%A0%EB%B3%80%ED%98%95/reference_plot_style.py) | 소스: `configure_reference_style` · `accuracy_color` · `label` · `is_filter_label` · `_fit_neighbor_text` · `draw_bar` · `finish_bar` · `plot_clean_bar` |
 | <a id="layout18-table-25-row-3"></a> [논문/5차/원고변형/render_saved_figures.py](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%9B%90%EA%B3%A0%EB%B3%80%ED%98%95/render_saved_figures.py) | 소스: `main` |
@@ -249,10 +271,12 @@
 
 <a id="️-환경과-설정"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실행 환경과 설정
 
 | 항목 | 조건·기본값 |
-| --- | --- |
+| :---: | :--- |
 | <a id="layout18-table-26-row-1"></a> 입력 표 | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
 | <a id="layout18-table-26-row-2"></a> 그림 도구 | NumPy·pandas·Matplotlib |
 | <a id="layout18-table-26-row-3"></a> 인자 | paper_filter_figures: --results·--output |
@@ -263,9 +287,13 @@
 
 <a id="-준비와-사용-순서"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 실행 순서
 
-1. 각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다.
+1.
+
+각 스크립트가 읽는 CSV/JSON과 결과 폴더를 먼저 확인합니다.
 2. 참조 스타일의 글꼴·레이블·색 설정과 실제 파일 경로를 준비합니다.
 3. 논문용 3개 그림 또는 저장 결과 전체 재렌더 중 목적에 맞는 스크립트를 선택합니다.
 4. 출력 그림의 값·조건명·표시 자릿수를 입력 표와 대조합니다.
@@ -274,9 +302,13 @@
 
 <a id="-결과를-읽는-방법"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 결과와 해석
 
-도표 재구성은 저장 결과의 표현을 바꾼 것입니다. 새 실험이나 별도 논문 성과로 세지 않습니다.
+**도표 재구성은 저장 결과의 표현을 바꾼 것입니다.**
+
+새 실험이나 별도 논문 성과로 세지 않습니다.
 
 그림 PDF15개는 그래프이며 이전 원고·축약본과 역할이 다릅니다. 코드·JSON·CSV·원본 실험 그래프와 최종 논문 첨부를 구분해 읽습니다.
 
@@ -284,31 +316,37 @@
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
-| --- | --- |
-| 실험과 렌더 | 모델 학습 성공과 저장 결과 그림 재작성을 혼동하지 않습니다. |
-| 원정밀도 | 표시용 반올림 수치에서 원래 값을 복원하지 않고 입력 표를 사용합니다. |
-| 의존 파일 | 스타일 모듈·노트북·CSV/JSON·폰트 경로를 함께 준비합니다. |
+| :---: | :--- |
+| **실험과 렌더** | 모델 학습 성공과 저장 결과 그림 재작성을 혼동하지 않습니다. |
+| **원정밀도** | 표시용 반올림 수치에서 원래 값을 복원하지 않고 입력 표를 사용합니다. |
+| **의존 파일** | 스타일 모듈·노트북·CSV/JSON·폰트 경로를 함께 준비합니다. |
 
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 직전 단계와 비교
 
-4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다. 원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다.
+**4차의 수치·그림 대조 이후 결과 표와 도표·참조 코드를 여러 전달 구성으로 정리한 단계입니다.**
+
+원고 변형의 편집 이력이며 새로운 연구 실험을 추가한 작업과 구분합니다.
 
 [직전 단계 전체 비교·구성](../revision-diffs/paper-5-%EC%97%B4%EB%9E%8C.md) · [전체 파일 크기·해시](../revision-manifests/paper-5.json)
 
 <details>
-<summary>이 단계의 파일 기록과 전체 해시</summary>
+<summary><strong>이 단계의 파일 기록과 전체 해시</strong></summary>
 
 아래 내용는 해당 단계가 기록될 당시의 파일 정보입니다. 현재 첨부는 [프로젝트 자료 안내](../PAPERS.md)에서 확인할 수 있습니다.
 
 | 파일 | 종류 | 바이트 | SHA-256 |
-| --- | --- | --- | --- |
+| :--- | :--- | ---: | :--- |
 | <a id="layout18-table-28-row-1"></a> [논문/5차/코드/ball_ok_ng_yolo_v7_reference.ipynb](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%BD%94%EB%93%9C/ball_ok_ng_yolo_v7_reference.ipynb) | .ipynb | 275847 | `e0470643575c3b6a85e6194d0652a15938411a99c14969ffee21b3e6390742ad` |
 | <a id="layout18-table-28-row-2"></a> [논문/5차/그림/Figure_1.pdf](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EA%B7%B8%EB%A6%BC/Figure_1.pdf) | .pdf | 24042 | `01af5553a52b9c3035cd8114c0e640c38e5c02fb4153d847c6f4b257d0960470` |
 | <a id="layout18-table-28-row-3"></a> [논문/5차/그림/Figure_2.pdf](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EA%B7%B8%EB%A6%BC/Figure_2.pdf) | .pdf | 22502 | `ed244b8ec78f613e98b9a17045a33c86f7e511315b82895dfe44370649e5133e` |

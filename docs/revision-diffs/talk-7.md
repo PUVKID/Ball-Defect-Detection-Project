@@ -1,5 +1,8 @@
 # 발표 자료 7차·실제 전체 비교
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
 기준 커밋 `c11b26cd24d75505a804db83db5a9fd5e7cfc85c`와 이번 공개 자료의 실제 전체 변경입니다.
 
 텍스트는 공백·개행·주석을 포함한 줄 비교이고 바이너리는 바이트 수와 SHA-256 을 기록합니다.
@@ -9,26 +12,26 @@
 이 비교 문서와 이번 변경 기록 자체는 자기 참조를 피하기 위해 아래 내용 비교에서 제외하고, 최종 Git 전체 변경·manifest에는 포함합니다.
 
 | 구분 | 파일 | 바이트 | 이전 SHA-256 | 현재 SHA-256 |
-| --- | --- | ---: | --- | --- |
-| 수정 | `README.md` | 57,728 → 58,507 | `6f33ccf4a48dfc6595d26f3444b1d95940f8e59af605e4b94a4a857cfc78098f` | `dc07f5ab8606288b37b5cf4b5031d8a6d3eb6520144f7ff36ffba5c181b94692` |
-| 수정 | `docs/PAPERS.md` | 3,487 → 4,285 | `25b1ebb660269db29492e8738f567708a7213be2819218f3312448d99043ca2b` | `8ba3382bbc6def001ed6c8d1d84795b892b1b3ce673db7fd7fa85c30f0995c86` |
-| 수정 | `docs/REVISION_INDEX.md` | 7,882 → 8,046 | `67fec4578cc6402a7dac2eaa9f2b5ee3df21e7b5371112b917760bbcbc30bad7` | `cc2a164f26e0341d5d3a1b1197d0d56f11c7ac39758576debb5f180d9ecd2bce` |
-| 수정 | `docs/latest/ball-conference-presentation.md` | 4,570 → 5,380 | `aa5606054dc4c88c5e0f7ea88812966e06d2e3ec5650eaf3fb7497ead782abc2` | `ae8d9c87fc0cf41799092ed1c86f12cd11da525db1ef6bd11bddfa3586abf150` |
-| 추가 | `docs/revisions/talk-7.md` | 0 → 7,914 | `없음` | `3ba5f9793d55d800d186b3c60aa4331669d88975a6475d58c969548bcd36fb7d` |
-| 수정 | `docs/읽기안내/레벨1.md` | 78,599 → 79,549 | `68f06cb3ac93e06e4913c027ed847ad63f2f81f7417a3cfad1f26293202231ca` | `ce4b782b604291595062066a3f0dc6dc7409d9cb7f80fd4dc1bb97b670ac751d` |
-| 수정 | `docs/읽기안내/레벨2.md` | 78,217 → 79,148 | `fb556686c4a3e82bcbfb61b407ef60f2da0cabfd11aa4264eea6335d27e1de8b` | `650318c27ed00614c03ddfd377fc6eb77075162b629ec91ba19da930953e3a92` |
-| 수정 | `docs/읽기안내/레벨3.md` | 78,264 → 79,209 | `19f020bab8b12a5c3b94365b8514bf2c8e55a2f7a4aaf273c2930f200709404b` | `14fa0ded6ffe505c2a27cbe3bc54c07253962d8f969e7414974490d91c7b5d14` |
-| 수정 | `docs/읽기안내/레벨4.md` | 78,529 → 79,462 | `c3ffcc7956645214f8d695367b3f95ec6af924009768d496870e87403a44d24e` | `74c7b796ffc92d025afe7492bdd1f8f8c4cbde6b9d0ca512507e5150c62fc84f` |
-| 수정 | `docs/읽기안내/레벨5.md` | 78,816 → 79,891 | `22e3bf23cf0181dd484916d91016e6a6369f7f5a3ae34cccb973818790c7776d` | `637c5dffd1ddff01c6e0d7c77469f7d2fb1eb95d377232c1efcb1040cea15999` |
-| 추가 | `발표자료/7차/README.md` | 0 → 760 | `없음` | `ebb21526944cf1cd581552934c4129c760c5c08bf4d69bb373a1804404451fda` |
-| 추가 | `발표자료/7차/추계학술대회_최종발표.pdf` | 0 → 4,124,280 | `없음` | `9f17a027e1b36acd1b18197001c165b5edf286bfec952464e1e806e2136657b9` |
-| 추가 | `발표자료/7차/추계학술대회_최종발표.pptx` | 0 → 22,945,531 | `없음` | `493cffb7a1af42a7bb1bc3f326b0a4ee43214539b2ff4529be011bb04841507d` |
-| 수정 | `발표자료/최종/README.md` | 3,429 → 4,239 | `e0e9bd542cff907b3111ca727e9773cfd2f3ca68417c8df0d353429222eb3e83` | `89af26576c20e67dbaf31f9e8e6266e3603da681aad494adaea94859c0485aea` |
-| 수정 | `발표자료/최종/추계학술대회_10분발표.pdf` | 4,127,253 → 4,124,280 | `27bb66b1b546e1eb9e687fe6fa40f6396a761316154bb8008ee92cbafc5c992c` | `9f17a027e1b36acd1b18197001c165b5edf286bfec952464e1e806e2136657b9` |
-| 수정 | `발표자료/최종/추계학술대회_10분발표.pptx` | 22,946,413 → 22,945,531 | `202ed43246ded67d9d7d5b26393e69f66e56e2dae64a7914072b1a3bef5c2689` | `493cffb7a1af42a7bb1bc3f326b0a4ee43214539b2ff4529be011bb04841507d` |
+| :---: | :--- | :--- | :--- | :--- |
+| **수정** | `README.md` | 57,728 → 58,507 | `6f33ccf4a48dfc6595d26f3444b1d95940f8e59af605e4b94a4a857cfc78098f` | `dc07f5ab8606288b37b5cf4b5031d8a6d3eb6520144f7ff36ffba5c181b94692` |
+| **수정** | `docs/PAPERS.md` | 3,487 → 4,285 | `25b1ebb660269db29492e8738f567708a7213be2819218f3312448d99043ca2b` | `8ba3382bbc6def001ed6c8d1d84795b892b1b3ce673db7fd7fa85c30f0995c86` |
+| **수정** | `docs/REVISION_INDEX.md` | 7,882 → 8,046 | `67fec4578cc6402a7dac2eaa9f2b5ee3df21e7b5371112b917760bbcbc30bad7` | `cc2a164f26e0341d5d3a1b1197d0d56f11c7ac39758576debb5f180d9ecd2bce` |
+| **수정** | `docs/latest/ball-conference-presentation.md` | 4,570 → 5,380 | `aa5606054dc4c88c5e0f7ea88812966e06d2e3ec5650eaf3fb7497ead782abc2` | `ae8d9c87fc0cf41799092ed1c86f12cd11da525db1ef6bd11bddfa3586abf150` |
+| **추가** | `docs/revisions/talk-7.md` | 0 → 7,914 | `없음` | `3ba5f9793d55d800d186b3c60aa4331669d88975a6475d58c969548bcd36fb7d` |
+| **수정** | `docs/읽기안내/레벨1.md` | 78,599 → 79,549 | `68f06cb3ac93e06e4913c027ed847ad63f2f81f7417a3cfad1f26293202231ca` | `ce4b782b604291595062066a3f0dc6dc7409d9cb7f80fd4dc1bb97b670ac751d` |
+| **수정** | `docs/읽기안내/레벨2.md` | 78,217 → 79,148 | `fb556686c4a3e82bcbfb61b407ef60f2da0cabfd11aa4264eea6335d27e1de8b` | `650318c27ed00614c03ddfd377fc6eb77075162b629ec91ba19da930953e3a92` |
+| **수정** | `docs/읽기안내/레벨3.md` | 78,264 → 79,209 | `19f020bab8b12a5c3b94365b8514bf2c8e55a2f7a4aaf273c2930f200709404b` | `14fa0ded6ffe505c2a27cbe3bc54c07253962d8f969e7414974490d91c7b5d14` |
+| **수정** | `docs/읽기안내/레벨4.md` | 78,529 → 79,462 | `c3ffcc7956645214f8d695367b3f95ec6af924009768d496870e87403a44d24e` | `74c7b796ffc92d025afe7492bdd1f8f8c4cbde6b9d0ca512507e5150c62fc84f` |
+| **수정** | `docs/읽기안내/레벨5.md` | 78,816 → 79,891 | `22e3bf23cf0181dd484916d91016e6a6369f7f5a3ae34cccb973818790c7776d` | `637c5dffd1ddff01c6e0d7c77469f7d2fb1eb95d377232c1efcb1040cea15999` |
+| **추가** | `발표자료/7차/README.md` | 0 → 760 | `없음` | `ebb21526944cf1cd581552934c4129c760c5c08bf4d69bb373a1804404451fda` |
+| **추가** | `발표자료/7차/추계학술대회_최종발표.pdf` | 0 → 4,124,280 | `없음` | `9f17a027e1b36acd1b18197001c165b5edf286bfec952464e1e806e2136657b9` |
+| **추가** | `발표자료/7차/추계학술대회_최종발표.pptx` | 0 → 22,945,531 | `없음` | `493cffb7a1af42a7bb1bc3f326b0a4ee43214539b2ff4529be011bb04841507d` |
+| **수정** | `발표자료/최종/README.md` | 3,429 → 4,239 | `e0e9bd542cff907b3111ca727e9773cfd2f3ca68417c8df0d353429222eb3e83` | `89af26576c20e67dbaf31f9e8e6266e3603da681aad494adaea94859c0485aea` |
+| **수정** | `발표자료/최종/추계학술대회_10분발표.pdf` | 4,127,253 → 4,124,280 | `27bb66b1b546e1eb9e687fe6fa40f6396a761316154bb8008ee92cbafc5c992c` | `9f17a027e1b36acd1b18197001c165b5edf286bfec952464e1e806e2136657b9` |
+| **수정** | `발표자료/최종/추계학술대회_10분발표.pptx` | 22,946,413 → 22,945,531 | `202ed43246ded67d9d7d5b26393e69f66e56e2dae64a7914072b1a3bef5c2689` | `493cffb7a1af42a7bb1bc3f326b0a4ee43214539b2ff4529be011bb04841507d` |
 
 <details>
-<summary>전체 변경 줄과 바이너리 대조</summary>
+<summary><strong>전체 변경 줄과 바이너리 대조</strong></summary>
 
 ```diff
 --- a/README.md

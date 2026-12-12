@@ -6,6 +6,11 @@
 
 # Ball Defect Detection · Level 3 — Practitioner
 
-Use the same image and confidence threshold for the raw and filtered runs. Compare predicted boxes with the same annotations.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Use the same image and confidence threshold for the raw and filtered runs.**
+
+Compare predicted boxes with the same annotations.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)

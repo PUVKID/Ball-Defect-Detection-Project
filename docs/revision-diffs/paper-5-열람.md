@@ -1,7 +1,10 @@
 # 차수 전체 비교
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
 | 부분 | 시작 자료 | 읽기 |
-| --- | --- | --- |
+| ---: | :--- | :---: |
 | 1 / 506 | 논문/5차/그림/Figure_1.pdf | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/paper-5-%EC%97%B4%EB%9E%8C_e40dfb1b/%EB%B9%84%EA%B5%90_001.md) |
 | 2 / 506 | 논문/5차/보존패키지/delivery_package/수정_코드/ball_ok_ng_yolo_v7_reference.ipynb | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/paper-5-%EC%97%B4%EB%9E%8C_e40dfb1b/%EB%B9%84%EA%B5%90_002.md) |
 | 3 / 506 | 이전 부분에 이어지는 비교 | [비교 읽기](../%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/paper-5-%EC%97%B4%EB%9E%8C_e40dfb1b/%EB%B9%84%EA%B5%90_003.md) |
