@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="paper-final.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-final.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="paper-final.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-final.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-논문-최종--5쪽-전체-원고-읽기"></a>
@@ -15,8 +14,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -49,15 +46,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -73,7 +67,7 @@
 
 ### LEVEL 2·5 쪽 전체 본과 편집 이력
 
-**5 쪽 전체 본과 편집 이력에서는 입력 자료와 결과물 사이의 연결을 봅니다. 500 영상·외부 5 겹 분할·단일 10 종/복합 5 종·조건별 재학습·잡음40/80·세시드를 읽고 원고 전체 비교에서 제목·문장·파일 차이를 확인합니다.**
+5 쪽 전체 본과 편집 이력에서는 입력 자료와 결과물 사이의 연결을 봅니다. 500 영상·외부 5 겹 분할·단일 10 종/복합 5 종·조건별 재학습·잡음40/80·세시드를 읽고 원고 전체 비교에서 제목·문장·파일 차이를 확인합니다.
 
 각 산출물이 연구·계산·설명 중 어느 역할인지 나누면 차수의 의미가 분명해집니다.
 
@@ -84,15 +78,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -123,15 +114,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -158,15 +146,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -201,8 +186,6 @@
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
 작은 볼의 검출 품질과 영상 단위 판정 규칙을 구분해 읽는 연구입니다.
@@ -212,8 +195,6 @@
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 방법과 구현
 
@@ -230,8 +211,6 @@
 
 <a id="-입력--처리--출력"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 입력 | 처리 | 출력 |
@@ -243,8 +222,6 @@
 <a name="files"></a>
 
 <a id="-파일과-핵심-처리"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 파일별 역할
 
@@ -266,12 +243,9 @@
 | :--- | :--- |
 | <a id="layout18-table-25-row-1"></a> [ball_ok_ng_yolo_v7.ipynb](../../ball_ok_ng_yolo_v7.ipynb) | 셀 3: `GpuSampler` · `__init__` · `run` · `stop`<br>셀 4: `_bar_colors` · `plot_clean_bar`<br>셀 6: `read_yolo_boxes` · `list_dataset`<br>셀 8: `_ellipse` · `_locate_part_once` · `locate_part`<br>셀 10: `assign_region` · `judge_boxes`<br>셀 12: `_gt_worker`<br>셀 14: `find_dup_groups` · `find_root` |
 
-
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -286,8 +260,6 @@
 
 <a id="-읽고-활용하는-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원고 읽기
 
 1.
@@ -301,8 +273,6 @@
 
 <a id="-결과를-읽는-방법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 결과와 해석
 
 일반 영상 단일 시드에서 Gamma0.3의 mAP50-95는 96.70%, Original은 96.53%로 원고가 보고합니다.
@@ -315,8 +285,6 @@
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
@@ -325,12 +293,9 @@
 | <a id="layout18-table-27-row-2"></a> 내부 분할 | 외부 평가 그룹은 분리하지만 내부 train/val에는 유사 그룹 중복이 남아 있습니다. |
 | <a id="layout18-table-27-row-3"></a> 지표 정의 | Strict Acc는 중심 거리·누락·추가 검출 규칙이며 전문가 OK/NG 판정이나 mAP와 같지 않습니다. |
 
-
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 단계와 비교
 
@@ -354,15 +319,12 @@
 | <a id="layout18-table-28-row-5"></a> [작성·게재 상태](../%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md) | .hwp | 73728 | `e2da90aa62385a49051ecc10c044177da4f32f93a62e3a188ac83d65438fc6cd` |
 | <a id="layout18-table-28-row-6"></a> `논문/최종/5장_원문.pdf` | .pdf | 420646 | `1a5074e28a0003d873e11d2d71eedc86a4a26bd098ed2360fd5418e4b32cd226` |
 
-
 </details>
 
 ---
 
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../%EB%85%BC%EB%AC%B8) · [논문 5차 · 재구성 패키지](paper-5.md)
 
-
 <a id="layout18-table-10-row-1"></a><a id="layout18-table-10-row-2"></a><a id="layout18-table-10-row-3"></a><a id="layout18-table-15-row-1"></a><a id="layout18-table-15-row-2"></a><a id="layout18-table-15-row-3"></a><a id="layout18-table-20-row-1"></a><a id="layout18-table-20-row-2"></a><a id="layout18-table-20-row-3"></a><a id="layout18-table-5-row-1"></a><a id="layout18-table-5-row-2"></a><a id="layout18-table-5-row-3"></a>
 
 </details>
-

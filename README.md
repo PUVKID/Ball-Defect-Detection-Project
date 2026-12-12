@@ -1,20 +1,16 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="ball-defect-detection-project"></a>
-<h1 align="center" id="project-title">Ball Defect Detection Project</h1>
-<p align="center">영상 필터 조합에 따라 작은 볼 결함을 얼마나 잘 찾는지 비교합니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Ball Defect Detection Project</h1>
+<p>영상 필터 조합에 따라 작은 볼 결함을 얼마나 잘 찾는지 비교합니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="볼-결함-탐지와-영상-필터-비교"></a>
 <a name="yolov8n--단일복합-전처리-필터--중복-그룹-분할--노이즈-강건성"></a>
 
 <a id="-ball-defect-detection-project"></a>
-
-
-
 
 YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능을 비교합니다.
 
@@ -32,8 +28,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 <a id="paper-errata-20261120"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 기존 원고와 정정 안내
 
 기존 5 쪽 HWP·PDF는 원문 그대로 보존합니다. 원고 그림의 세 값에 남은 이중 반올림 표시와 반복 문단을 별도 [논문 정정 안내](발표자료/5차/논문_정정안내.pdf)에서 구분해 설명합니다.
@@ -41,9 +35,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 발표 그래프는 저장된 원정밀도 값에서 한 번 반올림한 표시를 사용합니다.
 
 원고를 인용할 때 이 안내를 함께 확인합니다.
-
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신 발표·7차
 
@@ -59,8 +50,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 <a id="최신-발표--6차"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 발표 시각 개선·6차
 
 20장 발표의 연구 내용과 장별 대본을 유지하면서 파트 구분·도식 연결·차트 식별을 다듬었습니다. 6차는 같은 연구의 시각 표현 개정이며 새로운 학습·성능 측정을 추가한 차수가 아닙니다.
@@ -73,11 +62,9 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 <a id="최신-발표-자료--5차"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 발표 준비 자료·5차
 
-**필터 별 볼 검출 성능을 비교한 연구를 발표 슬라이드·10분 대본·질문과 답변으로 함께 읽습니다.**
+필터 별 볼 검출 성능을 비교한 연구를 발표 슬라이드·10분 대본·질문과 답변으로 함께 읽습니다.
 
 이번 차수는 저장된 결과의 전달 방식과 가독성을 다듬는 작업이며 새 학습 결과를 추가하지 않습니다.
 
@@ -106,8 +93,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 <a id="-연구-핵심"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 요약
 
 **YOLOv8n의 단일·복합 필터와 잡음·시드 조건을 비교한 연구를 설명합니다.**
@@ -133,7 +118,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 </div>
 
-
 **연구 원본 그림** — 별도로 보관한 원본의 필터별 노이즈 강도 비교 집계 그림입니다. 세 열은 노이즈 표준 편차 0·40·80이고, 지표는 mAP50-95입니다.
 
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
@@ -141,8 +125,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -157,8 +139,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 논문과 최신 자료
 
 | 자료 | 원문 파일 |
@@ -171,8 +151,6 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 전체 차수
 
@@ -192,16 +170,13 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 | **[최종](docs/revisions/code-final.md)** | <a id="layout18-table-4-row-12-field-1"></a>유사 영상 그룹과 교차검증을 구성하고 전처리 필터별 YOLO 검출, 볼 일치, 영역별 개수 판정과 추가 진단을 함께 계산하는 노트북입니다. | [폴더](%EC%B5%9C%EC%A2%85)<br>[전체 비교](docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md) |
 | **[이전 도커 실험·기존 결과표](docs/revisions/legacy.md)** | <a id="layout18-table-4-row-13-field-1"></a>단일·복합 필터 실험의 이전 노트북과 저장된 CSV·JSON·그래프를 함께 읽는 자료입니다.<br>결과표를 확인하는 경로와 새 학습을 수행하는 경로를 나누어 사용합니다. | [폴더](%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/%EB%B6%88%EB%9F%89%EA%B2%80%EC%B6%9C%EC%8B%A4%ED%97%98)<br>[전체 비교](docs/revision-diffs/legacy-%EC%97%B4%EB%9E%8C.md) |
 
-
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 방법
 
-**최종 연구는 원본 영상과 단일 필터 10개·조합 필터 5개의 볼 객체 검출을 비교합니다.**
+최종 연구는 원본 영상과 단일 필터 10개·조합 필터 5개의 볼 객체 검출을 비교합니다.
 
 근접 중복 이미지 묶음을 분리하고, 다중 시드·교차검증·노이즈 조건에서 결과의 안정성을 살펴봅니다. 노트북에는 중앙 영역의 방향별 개수로 OK/NG를 정하는 별도 실험도 포함되어 있습니다.
 
@@ -231,8 +206,6 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a id="-저장소-구성"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 저장소 구성
 
@@ -287,7 +260,6 @@ YOLOv8n 기반 볼 검출을 위한 단일 및 복합 전처리 필터의 성능
 | <a id="layout18-table-6-row-5"></a> 3개 시드 비교 | Invert +CLAHE Strict Acc 95.47±2.27%, 원본 95.40±0.53%; 단일 실행 98%를 반복 성능으로 대체하지 않음 |
 | <a id="layout18-table-6-row-6"></a> 노이즈 σ=80 | Blur 82.86±0.08%, 원본 79.60±0.26%의 원고 보고값 |
 
-
 엄격 일치는 주석·예측 중심을 가까운 순서로 일 대 일 대응시키며, 허용 거리는 주석 상자 긴 변의 0.5 배입니다. 상자의 겹침을 평가하는 mAP50-95와 기준이 다릅니다.
 
 원고의 외부 평가 fold는 유사 영상 그룹을 분리하지만, 내부 학습·검증에는 9~20개 그룹의 중복이 남아 있습니다.
@@ -300,11 +272,9 @@ YOLOv8n 기반 볼 검출을 위한 단일 및 복합 전처리 필터의 성능
 
 <a id="-주요-기술과-실험-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 기술과 실험 구성
 
-**OpenCV로 영상을 다루고, PyTorch·Kornia로 필터 연산을 구성합니다.**
+OpenCV로 영상을 다루고, PyTorch·Kornia로 필터 연산을 구성합니다.
 
 Ultralytics는 객체 검출을 담당하며 NumPy·pandas·Matplotlib는 결과 집계와 그림 생성에 사용합니다.
 
@@ -323,12 +293,9 @@ CLAHE는 clip limit 40·16×16 격자, Gamma는 0.3, Gaussian Blur는 σ20·121�
 | <a id="layout18-table-7-row-3"></a> 조합 필터 | Invert+CLAHE, Blur+Otsu, Sobel+Invert, HistEq+Emboss, Unsharp+Sobel |
 | <a id="layout18-table-7-row-4"></a> 추가 진단 | 볼 지우기·추가하기, 판정 임계값 변화, 분포 변화, 다중 시드 반복 |
 
-
 <a name="quick-start"></a>
 
 <a id="-빠른-시작"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 빠른 시작
 
@@ -349,8 +316,6 @@ python -m jupyter lab "최종/연구코드/ball_ok_ng_yolo_v7.ipynb"
 <a name="data-settings"></a>
 
 <a id="-데이터-구성과-실험-설정"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 데이터 구성과 실험 설정
 
@@ -380,8 +345,6 @@ DataSet/
 
 <a id="️-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 문제 해결
 
 | 증상 | 확인할 내용 |
@@ -397,8 +360,6 @@ DataSet/
 검출에서 판정까지, 조건을 나누어 비교합니다.
 
 <a id="-현재-첨부-문서"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신 문서와 변경 이력
 
@@ -417,8 +378,6 @@ DataSet/
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 방법과 조건
 
@@ -461,7 +420,6 @@ DataSet/
 | <a id="layout18-table-13-row-2"></a> 내부 분할 | 외부 평가 그룹은 분리하지만 내부 train/val에는 유사 그룹 중복이 남아 있습니다. |
 | <a id="layout18-table-13-row-3"></a> 지표 정의 | Strict Acc는 중심 거리·누락·추가 검출 규칙이며 전문가 OK/NG 판정이나 mAP와 같지 않습니다. |
 
-
 [파일 구성·핵심 정의·사용 순서](docs/revisions/paper-1.md) · [이 단계 전체 비교](docs/revision-diffs/paper-1.diff)
 
 <a id="-논문-2차--같은-설정을-더-명확하게-설명한-원고"></a>
@@ -502,7 +460,6 @@ DataSet/
 | <a id="layout18-table-16-row-1"></a> 일반화 범위 | 필터·잡음 조건별 재학습 결과이며 고정 모델의 미지 촬영 조건 적응성을 입증한 것은 아닙니다. |
 | <a id="layout18-table-16-row-2"></a> 내부 분할 | 외부 평가 그룹은 분리하지만 내부 train/val에는 유사 그룹 중복이 남아 있습니다. |
 | <a id="layout18-table-16-row-3"></a> 지표 정의 | Strict Acc는 중심 거리·누락·추가 검출 규칙이며 전문가 OK/NG 판정이나 mAP와 같지 않습니다. |
-
 
 [파일 구성·핵심 정의·사용 순서](docs/revisions/paper-2.md) · [이 단계 전체 비교](docs/revision-diffs/paper-2.diff)
 
@@ -545,7 +502,6 @@ DataSet/
 | <a id="layout18-table-19-row-2"></a> 내부 분할 | 외부 평가 그룹은 분리하지만 내부 train/val에는 유사 그룹 중복이 남아 있습니다. |
 | <a id="layout18-table-19-row-3"></a> 지표 정의 | Strict Acc는 중심 거리·누락·추가 검출 규칙이며 전문가 OK/NG 판정이나 mAP와 같지 않습니다. |
 
-
 [파일 구성·핵심 정의·사용 순서](docs/revisions/paper-3.md) · [이 단계 전체 비교](docs/revision-diffs/paper-3.diff)
 
 <a id="-논문-4차--원고-수치와-근거를-대조하는-도구"></a>
@@ -566,13 +522,11 @@ DataSet/
 | <a id="layout18-table-20-row-3"></a> 분할 점검 | 500 영상·368 유사 그룹·154 유사 쌍, 외부 중복 0 과 내부 9~20 그룹 중복을 확인하는 조건을 포함합니다. |
 | <a id="layout18-table-20-row-4"></a> 표시·서술 | 이중 반올림, HWP 그림 해상도, 인용·사사·원고 문장을 대조합니다. |
 
-
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
 | <a id="layout18-table-21-row-1"></a> 도구 | Python·NumPy와 CSV/JSON |
 | <a id="layout18-table-21-row-2"></a> 입력 | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
 | <a id="layout18-table-21-row-3"></a> 역할 | 입력 자료의 근거와 완결성을 대조 |
-
 
 도구는 paper_ready_for_submission =False를 요구하며 PASS·주의·수정 필요·확인 불가 상태를 구분합니다. 도구가 보존됐다는 사실만으로 원고가 수정됐거나 새 시험이 완료됐다고 보지 않습니다.
 
@@ -604,14 +558,12 @@ DataSet/
 | <a id="layout18-table-23-row-3"></a> 결과 재렌더 | render_saved_figures.py가 저장 JSON·CSV와 참조 노트북의 그림 함수를 이용합니다. |
 | <a id="layout18-table-23-row-4"></a> 입력 연결 | 재작성한 그림에 사용한 원자료 SHA를 기록하는 처리를 포함합니다. |
 
-
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
 | <a id="layout18-table-24-row-1"></a> 입력 표 | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
 | <a id="layout18-table-24-row-2"></a> 그림 도구 | NumPy·pandas·Matplotlib |
 | <a id="layout18-table-24-row-3"></a> 인자 | paper_filter_figures: --results·--output |
 | <a id="layout18-table-24-row-4"></a> 재렌더 인자 | --results·--output·--notebook |
-
 
 도표 재구성은 저장 결과의 표현을 바꾼 것입니다. 새 실험이나 별도 논문 성과로 세지 않습니다.
 
@@ -663,7 +615,6 @@ DataSet/
 | <a id="layout18-table-28-row-1"></a> 일반화 범위 | 필터·잡음 조건별 재학습 결과이며 고정 모델의 미지 촬영 조건 적응성을 입증한 것은 아닙니다. |
 | <a id="layout18-table-28-row-2"></a> 내부 분할 | 외부 평가 그룹은 분리하지만 내부 train/val에는 유사 그룹 중복이 남아 있습니다. |
 | <a id="layout18-table-28-row-3"></a> 지표 정의 | Strict Acc는 중심 거리·누락·추가 검출 규칙이며 전문가 OK/NG 판정이나 mAP와 같지 않습니다. |
-
 
 [파일 구성·핵심 정의·사용 순서](docs/revisions/paper-final.md) · [이 단계 전체 비교](docs/revision-diffs/paper-final-%EC%97%B4%EB%9E%8C.md)
 
@@ -866,7 +817,6 @@ DataSet/
 | <a id="layout18-table-44-row-4"></a> 검출 품질 | ball_match_stats는 라벨 크기의 0.5 배 중심 허용 거리로 일대일 매칭하고 누락·추가 검출을 셉니다. |
 | <a id="layout18-table-44-row-5"></a> 필터 실험 | train_per_filter·inference_only 모드와 결과 서명 기반 캐시를 구분합니다. |
 
-
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
 | **기본 학습** | YOLOv8n·100epoch·1280·batch8 |
@@ -888,7 +838,6 @@ OKNG_CSV가 없을 때 규칙 기반 정답과의 일치도를 전문가 판정 
 | <a id="layout18-table-46-row-3"></a> 지표 정의 | Strict Acc는 중심 거리·누락·추가 검출 규칙이며 전문가 OK/NG 판정이나 mAP와 같지 않습니다. |
 | <a id="layout18-table-46-row-4"></a> 실행 비용 | GPU 학습·여러 조건 평가·모니터 스레드와 파일 생성이 포함됩니다.<br>단순 열람과 전체 실행을 구분합니다. |
 | <a id="layout18-table-46-row-5"></a> 캐시 | 자료·가중치·임계값·필터 파라미터의 서명이 같을 때 결과를 재사용합니다. |
-
 
 [파일 구성·핵심 정의·사용 순서](docs/revisions/code-final.md) · [이 단계 전체 비교](docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md)
 

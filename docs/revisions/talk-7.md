@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="talk-7.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Ftalk-7.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="talk-7.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Ftalk-7.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # 발표 자료 7차·마지막 감사 인사 장 정리
@@ -12,8 +11,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -35,16 +32,12 @@
 
 [이 수준의 직전 6차](talk-6.md#user-content-reading-level-1) · [프로젝트 안내](../읽기안내/레벨1.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md) · [7차 자료](../../발표자료/7차) · [실제 전체 비교](../revision-diffs/talk-7.md)
 
-
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -64,8 +57,6 @@
 
 [이 수준의 직전 6차](talk-6.md#user-content-reading-level-2) · [프로젝트 안내](../읽기안내/레벨2.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md) · [7차 자료](../../발표자료/7차) · [실제 전체 비교](../revision-diffs/talk-7.md)
 
-
-
 </details>
 
 <details>
@@ -73,13 +64,11 @@
 
 <a id="reading-level-3"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 현재 파일과 기존 연습 자료의 연결
 
-**변경 대상은 마지막 장의 보조 문구와 안내입니다. 7차 PPTX는 편집·상영 원본이고 PDF는 같은 슬라이드의 열람 본입니다.**
+변경 대상은 마지막 장의 보조 문구와 안내입니다. 7차 PPTX는 편집·상영 원본이고 PDF는 같은 슬라이드의 열람 본입니다.
 
 마지막 장의 질의응답 문구, 하단 네 파트 라벨과 네 안내선을 제거했습니다. 감사 인사·저자·학교 마크·페이지 번호를 확인한 뒤 상영 파일로 사용합니다.
 
@@ -93,16 +82,12 @@
 
 [이 수준의 직전 6차](talk-6.md#user-content-reading-level-3) · [프로젝트 안내](../읽기안내/레벨3.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md) · [7차 자료](../../발표자료/7차) · [실제 전체 비교](../revision-diffs/talk-7.md)
 
-
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -124,16 +109,12 @@ PPTX의 슬라이드 내용과 PDF 렌더링을 대조하며 마지막 장의 �
 
 [이 수준의 직전 6차](talk-6.md#user-content-reading-level-4) · [프로젝트 안내](../읽기안내/레벨4.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md) · [7차 자료](../../발표자료/7차) · [실제 전체 비교](../revision-diffs/talk-7.md)
 
-
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -160,4 +141,3 @@ PPTX의 마지막 슬라이드에서 질의응답과 하단 파트 라벨·선�
 [이 수준의 직전 6차](talk-6.md#user-content-reading-level-5) · [프로젝트 안내](../읽기안내/레벨5.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md) · [7차 자료](../../발표자료/7차) · [실제 전체 비교](../revision-diffs/talk-7.md)
 
 </details>
-

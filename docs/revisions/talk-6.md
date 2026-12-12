@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="talk-6.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Ftalk-6.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="talk-6.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Ftalk-6.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # 발표 자료 6차·파트와 비교 차트의 시각 개선
@@ -12,8 +11,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -46,16 +43,12 @@
 
 [이 수준의 직전 5차](talk-5.md#user-content-reading-level-1) · [프로젝트 안내](../읽기안내/레벨1.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨1.md) · [6차 자료](../../발표자료/6차) · [실제 전체 비교](../revision-diffs/talk-6.md)
 
-
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -88,8 +81,6 @@
 
 [이 수준의 직전 5차](talk-5.md#user-content-reading-level-2) · [프로젝트 안내](../읽기안내/레벨2.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨2.md) · [6차 자료](../../발표자료/6차) · [실제 전체 비교](../revision-diffs/talk-6.md)
 
-
-
 </details>
 
 <details>
@@ -97,13 +88,11 @@
 
 <a id="reading-level-3"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 3 - Practitioner
 
 ### LEVEL 3 · 발표 파일과 연습 자료를 함께 사용
 
-**같은 연구를 설명하는 20장 발표의 시각 표현을 개정했습니다. 6차 PPTX는 편집·상영용이고 PDF는 동일한 슬라이드의 열람 본입니다. 20장 순서와 장별 발화 내용은 유지하여 5차 대본을 같이 사용합니다.**
+같은 연구를 설명하는 20장 발표의 시각 표현을 개정했습니다. 6차 PPTX는 편집·상영용이고 PDF는 동일한 슬라이드의 열람 본입니다. 20장 순서와 장별 발화 내용은 유지하여 5차 대본을 같이 사용합니다.
 
 질문·답변, 답 없는 발표 연습 질문지, 연구 이해 자료와 논문 정정 안내도 5차 파일을 이어 씁니다.
 
@@ -126,16 +115,12 @@
 
 [이 수준의 직전 5차](talk-5.md#user-content-reading-level-3) · [프로젝트 안내](../읽기안내/레벨3.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨3.md) · [6차 자료](../../발표자료/6차) · [실제 전체 비교](../revision-diffs/talk-6.md)
 
-
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -168,8 +153,6 @@
 
 [이 수준의 직전 5차](talk-5.md#user-content-reading-level-4) · [프로젝트 안내](../읽기안내/레벨4.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨4.md) · [6차 자료](../../발표자료/6차) · [실제 전체 비교](../revision-diffs/talk-6.md)
 
-
-
 </details>
 
 <details>
@@ -177,13 +160,11 @@
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 ### LEVEL 5 · 데이터 불변성과 해석 범위를 대조
 
-**같은 연구를 설명하는 20장 발표의 시각 표현을 개정했습니다. 6차 변경 대상은 발표 시각 표현과 이를 설명하는 공개 문서입니다.**
+같은 연구를 설명하는 20장 발표의 시각 표현을 개정했습니다. 6차 변경 대상은 발표 시각 표현과 이를 설명하는 공개 문서입니다.
 
 원 정밀도 집계와 20장 내용·대본, 기존 5차 자료·원고·정정 안내를 보존합니다. PPTX의 차트 값과 PDF 표시, 도식 연결·범례·표식의 의미가 서로 일치해야 합니다.
 
@@ -209,4 +190,3 @@
 [이 수준의 직전 5차](talk-5.md#user-content-reading-level-5) · [프로젝트 안내](../읽기안내/레벨5.md) · [같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md) · [6차 자료](../../발표자료/6차) · [실제 전체 비교](../revision-diffs/talk-6.md)
 
 </details>
-

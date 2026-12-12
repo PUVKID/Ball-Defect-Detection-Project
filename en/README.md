@@ -1,20 +1,16 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="ball-defect-detection-project"></a>
-<h1 align="center" id="project-title">Ball Defect Detection Project</h1>
-<p align="center">Compare image filters for detecting small manufacturing defects.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Ball-Defect-Detection-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Ball Defect Detection Project</h1>
+<p>Compare image filters for detecting small manufacturing defects.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Ball-Defect-Detection-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="볼-결함-탐지와-영상-필터-비교"></a>
 <a name="yolov8n--단일복합-전처리-필터--중복-그룹-분할--노이즈-강건성"></a>
 
 <a id="-ball-defect-detection-project"></a>
-
-
-
 
 This study compares single and combined preprocessing filters for YOLOv8n-based ball-object detection.
 
@@ -32,8 +28,6 @@ This study compares single and combined preprocessing filters for YOLOv8n-based 
 
 <a id="paper-errata-20261120"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Original manuscript and correction notice
 
 The existing 5-page HWP/PDF originals are preserved unchanged. A separate [paper correction notice](../발표자료/5차/논문_정정안내.pdf) explains the double-rounding displays remaining in three figure values and the repeated paragraph.
@@ -41,9 +35,6 @@ The existing 5-page HWP/PDF originals are preserved unchanged. A separate [paper
 Presentation graphs use a single rounding step from saved full-precision values.
 
 Read the notice alongside the manuscript when citing it.
-
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Latest presentation · Revision 7
 
@@ -61,8 +52,6 @@ Use it with the [Revision 5 script, questions/answers, research guide, photo col
 
 <a id="최신-발표--6차"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Presentation visual improvements · Revision 6
 
 Part divisions, diagram connections, and chart identification were refined while retaining the 20-slide research content and slide-by-slide script.
@@ -77,11 +66,9 @@ Use the [Revision 5 materials](../발표자료/5차) for the script, anticipated
 
 <a id="최신-발표-자료--5차"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Presentation preparation · Revision 5
 
-**Read the filter-based ball-detection study through its slides, 10-minute script, and questions/answers.**
+Read the filter-based ball-detection study through its slides, 10-minute script, and questions/answers.
 
 This revision improves communication and readability of saved results; it adds no new training results.
 
@@ -112,11 +99,9 @@ Field: Computer vision › Deep-learning object detection › Small objects and 
 
 <a id="-연구-핵심"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Research overview
 
-**The study compares YOLOv8n single/combined filters, noise conditions, and seeds.**
+The study compares YOLOv8n single/combined filters, noise conditions, and seeds.
 
 The complete final 5-page manuscript remains local and is not public. Change descriptions distinguish earlier revisions and abridged versions.
 
@@ -139,7 +124,6 @@ These are separate from research-experiment revisions; their public folders reta
 
 </div>
 
-
 **Original research figure** — A separately preserved original aggregate figure comparing filters by noise intensity. The three columns use noise standard deviations 0·40·80; the metric is mAP50-95.
 
 [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
@@ -147,8 +131,6 @@ These are separate from research-experiment revisions; their public folders reta
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Input, processing, and output
 
@@ -163,8 +145,6 @@ These are separate from research-experiment revisions; their public folders reta
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Paper and current materials
 
 | Material | Original source |
@@ -177,8 +157,6 @@ These are separate from research-experiment revisions; their public folders reta
 [Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## All revisions
 
@@ -198,16 +176,13 @@ These are separate from research-experiment revisions; their public folders reta
 | **[Final (Korean source)](../docs/revisions/code-final.md)** | <a id="layout18-table-4-row-12-field-1"></a>A notebook organizing similar-image groups/cross-validation and calculating filter-specific YOLO detection, ball matching, regional count decisions, and additional diagnostics. | [Folder](../%EC%B5%9C%EC%A2%85)<br>[Full comparison (Korean source)](../docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md) |
 | [Earlier Docker experiments and result tables (Korean source)](../docs/revisions/legacy.md) | <a id="layout18-table-4-row-13-field-1"></a>Materials combining earlier single/combined-filter notebooks with saved CSV, JSON, and graphs.<br>Inspecting saved tables and performing new training are separate workflows. | [Folder](../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/%EB%B6%88%EB%9F%89%EA%B2%80%EC%B6%9C%EC%8B%A4%ED%97%98)<br>[Full comparison (Korean source)](../docs/revision-diffs/legacy-%EC%97%B4%EB%9E%8C.md) |
 
-
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Research method
 
-**The final study compares ball detection on original images, 10 single filters, and 5 combined filters.**
+The final study compares ball detection on original images, 10 single filters, and 5 combined filters.
 
 Near-duplicate image groups are separated for evaluation, and stability is examined across multiple seeds, cross-validation, and noise conditions.
 
@@ -239,8 +214,6 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a id="-저장소-구성"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Repository structure
 
@@ -295,7 +268,6 @@ The research manuscript follows the 2026 Fall Conference format of the [Korean I
 | <a id="layout18-table-6-row-5"></a> Three-seed comparison | Invert +CLAHE Strict Acc 95.47±2.27%, original 95.40±0.53%; the single-run 98% is not substituted for repeated performance |
 | <a id="layout18-table-6-row-6"></a> Noise σ=80 | Manuscript-reported Blur 82.86±0.08%, original 79.60±0.26% |
 
-
 Strict matching pairs annotated/predicted centers one-to-one in nearest-first order, with allowed distance 0.5 times the annotation box's longer side.
 
 It differs from mAP50-95, which assesses box overlap.
@@ -312,11 +284,9 @@ Alongside paper filter comparisons, the notebook includes a 100-epoch baseline e
 
 <a id="-주요-기술과-실험-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Main technologies and experiment structure
 
-**OpenCV handles images; PyTorch/Kornia implement filters.**
+OpenCV handles images; PyTorch/Kornia implement filters.
 
 Ultralytics performs object detection, while NumPy, pandas, and Matplotlib aggregate results and generate figures.
 
@@ -335,12 +305,9 @@ The notebook begins with early development experiments and later adds cross-vali
 | <a id="layout18-table-7-row-3"></a> Combined filters | Invert+CLAHE, Blur+Otsu, Sobel+Invert, HistEq+Emboss, Unsharp+Sobel |
 | <a id="layout18-table-7-row-4"></a> Additional diagnostics | Remove/add balls, vary decision thresholds, change distributions, and repeat across seeds |
 
-
 <a name="quick-start"></a>
 
 <a id="-빠른-시작"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Quick start
 
@@ -361,8 +328,6 @@ Original images, training weights, and a complete runtime must be prepared separ
 <a name="data-settings"></a>
 
 <a id="-데이터-구성과-실험-설정"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Data and experiment settings
 
@@ -394,8 +359,6 @@ This evaluates rule-based decision agreement; comparison against separate expert
 
 <a id="️-문제-해결"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Troubleshooting
 
 | Symptom | What to check |
@@ -412,11 +375,9 @@ Compare conditions separately, from detection to decisions.
 
 <a id="-현재-첨부-문서"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Current documents and change history
 
-**This compares current public materials with the previous public version.**
+This compares current public materials with the previous public version.
 
 The all-revisions table describes earlier manuscript, presentation, and code stages. Unpublished manuscript bodies and editable originals remain local and are not public.
 
@@ -431,8 +392,6 @@ The all-revisions table describes earlier manuscript, presentation, and code sta
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Methods and conditions by revision
 
@@ -477,7 +436,6 @@ Read ordinary-condition results separately from noise-condition stability and va
 | <a id="layout18-table-13-row-2"></a> Internal splits | Outer evaluation groups are separated, but similar-group overlap remains in internal train/val. |
 | <a id="layout18-table-13-row-3"></a> Metric definitions | Strict Acc uses center-distance, missing-detection, and extra-detection rules; it is distinct from expert OK/NG judgments and mAP. |
 
-
 [Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-1.md) · [Full comparison for this stage](../docs/revision-diffs/paper-1.diff)
 
 <a id="-논문-2차--같은-설정을-더-명확하게-설명한-원고"></a>
@@ -520,7 +478,6 @@ Read ordinary-condition results separately from noise-condition stability and va
 | <a id="layout18-table-16-row-1"></a> Generalization | Results retrain per filter/noise condition; they do not establish a fixed model's adaptability to unknown capture conditions. |
 | <a id="layout18-table-16-row-2"></a> Internal splits | Outer evaluation groups are separated, but similar-group overlap remains in internal train/val. |
 | <a id="layout18-table-16-row-3"></a> Metric definitions | Strict Acc uses center-distance, missing-detection, and extra-detection rules; it is distinct from expert OK/NG judgments and mAP. |
-
 
 [Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-2.md) · [Full comparison for this stage](../docs/revision-diffs/paper-2.diff)
 
@@ -565,7 +522,6 @@ Read ordinary-condition results separately from noise-condition stability and va
 | <a id="layout18-table-19-row-2"></a> Internal splits | Outer evaluation groups are separated, but similar-group overlap remains in internal train/val. |
 | <a id="layout18-table-19-row-3"></a> Metric definitions | Strict Acc uses center-distance, missing-detection, and extra-detection rules; it is distinct from expert OK/NG judgments and mAP. |
 
-
 [Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-3.md) · [Full comparison for this stage](../docs/revision-diffs/paper-3.diff)
 
 <a id="-논문-4차--원고-수치와-근거를-대조하는-도구"></a>
@@ -586,13 +542,11 @@ A review-tool stage comparing manuscript tables, figures, and text with saved fu
 | <a id="layout18-table-20-row-3"></a> Split checks | Includes conditions checking 500 images, 368 similar groups, 154 similar pairs, 0 outer overlap, and 9~20 overlapping internal groups. |
 | <a id="layout18-table-20-row-4"></a> Display and text | Compare double rounding, HWP figure resolution, citations, acknowledgments, and manuscript sentences. |
 
-
 | Input or condition | Description |
 | :---: | :--- |
 | <a id="layout18-table-21-row-1"></a> Tools | Python, NumPy, and CSV/JSON |
 | <a id="layout18-table-21-row-2"></a> Inputs | audit.json, manuscript, result CSV, recalculated, container_dataset, main_findings, and related materials |
 | <a id="layout18-table-21-row-3"></a> Role | Compare input evidence and completeness |
-
 
 The tools require paper_ready_for_submission =False and distinguish PASS, caution, correction needed, and unverifiable states.
 
@@ -630,14 +584,12 @@ Retraining models and redrawing saved results use separate workflows.
 | <a id="layout18-table-23-row-3"></a> Rerendering | render_saved_figures.py uses saved JSON/CSV and plotting functions from the reference notebook. |
 | <a id="layout18-table-23-row-4"></a> Input binding | Includes recording SHAs of the raw inputs used in regenerated figures. |
 
-
 | Input or condition | Description |
 | :--- | :--- |
 | <a id="layout18-table-24-row-1"></a> Input tables | table_round1·table_round2·table_grid_noise40·table_grid_noise80 |
 | <a id="layout18-table-24-row-2"></a> Figure tools | NumPy·pandas·Matplotlib |
 | <a id="layout18-table-24-row-3"></a> Arguments | paper_filter_figures: --results·--output |
 | <a id="layout18-table-24-row-4"></a> Rerender arguments | --results·--output·--notebook |
-
 
 Figure reconstruction changes the presentation of saved results. It is not counted as a new experiment or separate paper achievement.
 
@@ -695,7 +647,6 @@ Read ordinary-condition results separately from noise-condition stability and va
 | <a id="layout18-table-28-row-1"></a> Generalization | Results retrain per filter/noise condition; they do not establish a fixed model's adaptability to unknown capture conditions. |
 | <a id="layout18-table-28-row-2"></a> Internal splits | Outer evaluation groups are separated, but similar-group overlap remains in internal train/val. |
 | <a id="layout18-table-28-row-3"></a> Metric definitions | Strict Acc uses center-distance, missing-detection, and extra-detection rules; it is distinct from expert OK/NG judgments and mAP. |
-
 
 [Files, key definitions, and reading order (Korean source)](../docs/revisions/paper-final.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/paper-final-%EC%97%B4%EB%9E%8C.md)
 
@@ -908,7 +859,6 @@ A notebook organizing similar-image groups/cross-validation and calculating filt
 | <a id="layout18-table-44-row-4"></a> Detection quality | ball_match_stats performs one-to-one matching with center-distance tolerance 0.5 times annotation size, counting missing/extra detections. |
 | <a id="layout18-table-44-row-5"></a> Filter experiments | Distinguish train_per_filter, inference_only, and result-signature caches. |
 
-
 | Input or condition | Description |
 | :--- | :--- |
 | **Base training** | YOLOv8n·100epoch·1280·batch8 |
@@ -930,7 +880,6 @@ Without OKNG_CSV, agreement with rule-based ground truth is not expert-judgment 
 | <a id="layout18-table-46-row-3"></a> Metric definitions | Strict Acc uses center-distance, missing-detection, and extra-detection rules; it is distinct from expert OK/NG judgments and mAP. |
 | <a id="layout18-table-46-row-4"></a> Execution cost | Includes GPU training, evaluation across conditions, monitor threads, and file generation.<br>Distinguish browsing from full execution. |
 | <a id="layout18-table-46-row-5"></a> Caching | Reuse results when data, weights, thresholds, and filter-parameter signatures match. |
-
 
 [Files, key definitions, and reading order (Korean source)](../docs/revisions/code-final.md) · [Full comparison for this stage (Korean source)](../docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md)
 

@@ -1,7 +1,7 @@
 # 차수 전체 비교
 
 | 부분 | 시작 자료 | 읽기 |
-| --- | --- | --- |
+| ---: | :--- | :--- |
 | 1 / 7 | after/README.md | [비교 읽기](%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/privacy-changes-%EC%97%B4%EB%9E%8C_a4658017/%EB%B9%84%EA%B5%90_001.md) |
 | 2 / 7 | 이전 부분에 이어지는 비교 | [비교 읽기](%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/privacy-changes-%EC%97%B4%EB%9E%8C_a4658017/%EB%B9%84%EA%B5%90_002.md) |
 | 3 / 7 | 이전 부분에 이어지는 비교 | [비교 읽기](%EB%B9%84%EA%B5%90%EC%9E%90%EB%A3%8C/privacy-changes-%EC%97%B4%EB%9E%8C_a4658017/%EB%B9%84%EA%B5%90_003.md) |

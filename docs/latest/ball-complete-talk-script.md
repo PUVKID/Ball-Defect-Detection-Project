@@ -1,16 +1,13 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="ball-complete-talk-script.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Flatest%2Fball-complete-talk-script.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="ball-complete-talk-script.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Flatest%2Fball-complete-talk-script.md">웹에서 보기 ↗</a></p>
+<p><a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-볼-검출-10분-발표-완성-대본-4차"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 현재 발표 자료·5차
 
-**현재 개정 자료는 5차의 PPTX·발표 PDF·10분 대본 PDF·예상 질문과 답변 PDF·연구 이해 자료 PDF·필터 사진 모음 PDF·발표 연습 질문지 PDF입니다.**
+현재 개정 자료는 5차의 PPTX·발표 PDF·10분 대본 PDF·예상 질문과 답변 PDF·연구 이해 자료 PDF·필터 사진 모음 PDF·발표 연습 질문지 PDF입니다.
 
 아래 기존 기록은 이전 차수의 설명과 당시 해시를 보존한 이력입니다.
 
@@ -39,8 +36,6 @@
 
 <a id="-이-자료를-읽는-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 이 자료를 읽는 순서
 
 1.
@@ -52,8 +47,6 @@
 
 <a id="-연결된-내용"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연결된 내용
 
 | 구성 | 읽을 내용 |
@@ -64,8 +57,6 @@
 | **원고 연결** | 수치와 지표의 의미를 논문·슬라이드와 같은 기준으로 읽습니다. |
 
 <a id="-해석-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 해석 범위
 
@@ -79,7 +70,6 @@
 | 원문 파일 | 바이트 | SHA-256 |
 | :--- | ---: | :--- |
 | <a id="layout18-table-2-row-1"></a> [10분_학술대회_발표대본.txt](../../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/4%EC%B0%A8/10%EB%B6%84_%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C_%EB%B0%9C%ED%91%9C%EB%8C%80%EB%B3%B8.txt) | 12643 | `458a6f66cc3d55002025cbae65561357e6bc37dc3c5341802bae92c2ee3462c6` |
-
 
 </details>
 

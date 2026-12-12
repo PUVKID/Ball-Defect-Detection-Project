@@ -1,18 +1,15 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../README.md"><img src="../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="PAPERS.md">한국어</a> &nbsp; · &nbsp; <a href="../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2FPAPERS.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="PAPERS.md">한국어</a> &nbsp;·&nbsp; <a href="../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2FPAPERS.md">웹에서 보기 ↗</a></p>
+<p><a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-논문과-최신-자료"></a>
 
 <a id="현재-발표-자료--5차"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 발표 준비 자료·5차
 
-**5차 보존 자료는 5차의 PPTX·발표 PDF·10분 대본 PDF·예상 질문과 답변 PDF·연구 이해 자료 PDF·필터 사진 모음 PDF·발표 연습 질문지 PDF입니다.**
+5차 보존 자료는 5차의 PPTX·발표 PDF·10분 대본 PDF·예상 질문과 답변 PDF·연구 이해 자료 PDF·필터 사진 모음 PDF·발표 연습 질문지 PDF입니다.
 
 아래 기존 기록은 이전 차수의 설명과 당시 해시를 보존한 이력입니다.
 
@@ -35,8 +32,6 @@
 </details>
 <!-- reading-levels17:end -->
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 최신 발표·7차
 
 마지막 장은 감사 인사 중심으로 정리했습니다. 질의응답 문구와 하단 네 파트 안내·선을 제거하고, 감사 인사·저자·학교 마크·페이지 번호를 유지했습니다.  
@@ -48,10 +43,7 @@
 
 [5차 대본·질문과 답변·연구 이해·사진모음·논문 정정 안내](../발표자료/5차)는 함께 사용합니다. 기존 6차 발표도 보존합니다.
 
-
 <a id="현재-발표--6차"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 발표 시각 개선·6차
 
@@ -63,10 +55,7 @@
 | **6차 PPTX·PDF** | 현재 발표·편집 원본 | [파일](../발표자료/6차) · [상세](../docs/revisions/talk-6.md) |
 | **5차 준비 자료** | 대본·질의 응답·이해·사진·논문 정정 안내 | [기존 자료](../발표자료/5차) |
 
-
 <a id="paper-errata-20261120"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 기존 원고와 정정 안내
 
@@ -75,7 +64,6 @@
 발표 그래프는 저장된 원정밀도 값에서 한 번 반올림한 표시를 사용합니다.
 
 원고를 인용할 때 이 안내를 함께 확인합니다.
-
 
 미게재 논문은 작성·게재 상태와 연구 설명을 안내합니다. 원고 본문과 편집 원본은 저자·소속·이메일·사진을 포함한 로컬 원문으로 보존하며 공개하지 않습니다.  
 발표·대본·연구노트는 문서 목적과 공개 범위를 구분해 연결합니다.
@@ -88,4 +76,3 @@
 | **완성 대본·볼 검출 발표 4차** | [TXT 다운로드](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/4%EC%B0%A8/10%EB%B6%84_%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C_%EB%B0%9C%ED%91%9C%EB%8C%80%EB%B3%B8.txt) |
 
 공식 논문 URL은 확인 후 이 안내와 첫 화면에 함께 연결합니다. [코드 차수와 이전 원고의 변경 설명](REVISION_INDEX.md)을 확인할 수 있습니다.
-
