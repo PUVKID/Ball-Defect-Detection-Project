@@ -2,6 +2,12 @@
 
 # 변경 기록
 
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&view=doc&file=CHANGELOG.md)
+
+<!-- portfolio-doc-nav:end -->
+
 ## 2026-10-28 · 소개와 연구 자료 정리
 
 - 프로젝트 소개와 차수 설명을 연구·개발 내용 중심으로 다듬었습니다.
