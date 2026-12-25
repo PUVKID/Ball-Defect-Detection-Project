@@ -8,6 +8,12 @@
 
 # Ball Defect Detection · Level 2 — Explorer
 
+## Keep the inputs, detector and rule separate
+
+The notebook groups similar images, trains under different preprocessing conditions and evaluates held-out folds. The detector outputs ball locations. The layout or count rule consumes those detections to answer a separate decision question.
+
+Compare raw, single-filter and combined-filter cases only under the conditions identified in their records. Presentation revisions help explain those comparisons. They do not supply separate training results.
+
 The filter changes the image presented to YOLOv8n.
 
 A brighter edge can help localize the ball or turn background noise into a false positive.

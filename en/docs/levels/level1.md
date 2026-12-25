@@ -8,6 +8,16 @@
 
 # Ball Defect Detection · Level 1 — Beginner
 
+## Follow a ball from image to decision
+
+YOLOv8n locates small balls in an image. The workflow compares preprocessing filters, then the final notebook also evaluates a separate layout or count rule. Finding a ball and deciding whether a layout meets the rule are different steps.
+
+| If you are reading… | Start with… |
+| --- | --- |
+| The detection task | The original image and which detections were missed or added. |
+| The study's result | The matching manuscript stage and saved condition. |
+| The slide deck | The presentation revision that shows the result and its labels. |
+
 Can the detector still find a ball when it covers only a few pixels?
 
 Start with a missed detection and inspect the original frame.

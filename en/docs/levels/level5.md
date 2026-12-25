@@ -8,6 +8,12 @@
 
 # Ball Defect Detection · Level 5 — Expert
 
+## Trace evidence to the original condition
+
+Compare splits and object-size or noise groups before judging whether an aggregate result applies to the smallest objects. Keep the earlier Docker outputs as historical evidence and the final notebook's diagnostic cases separate from the manuscript experiment.
+
+The correction notice records three displayed rounding values and a repeated paragraph without changing the saved measurements. Presentation revision 7 concerns the closing slide. It does not add a run or change the underlying study. The public manuscript guide records that writing is complete and publication remains pending.
+
 Review duplicate groups across splits and evaluate noise levels separately.
 
 A gain averaged over the dataset can conceal failures on the smallest objects.

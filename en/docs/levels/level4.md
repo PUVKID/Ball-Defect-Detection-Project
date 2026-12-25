@@ -8,6 +8,16 @@
 
 # Ball Defect Detection · Level 4 — Advanced
 
+## Distinguish detector and rule outputs
+
+| Output | How it is counted |
+| --- | --- |
+| Strict Acc | All labeled centers in an image are matched, with no extra detections. |
+| mAP50 and mAP50–95 | Held-out detector metrics, reported separately from the image-level matching rule. |
+| Count or layout decision | The notebook's downstream rules use detected positions or counts to evaluate the arrangement. |
+
+The final notebook includes additional diagnostic cases. Keep them distinct from manuscript-reported conditions when tracing the code or comparing scores.
+
 Separate the effect of filtering from the effect of the detector.
 
 Keep input resolution, split and box matching fixed.

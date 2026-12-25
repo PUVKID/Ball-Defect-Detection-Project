@@ -8,6 +8,14 @@
 
 # Ball Defect Detection · Level 3 — Practitioner
 
+## Check a reported result against its record
+
+1. Identify the manuscript stage or notebook condition.
+2. Check the input labels and preprocessing configuration shown for that condition.
+3. Match the displayed graph to its stored data. Use the correction notice for the three rounded display values and repeated manuscript paragraph.
+4. Note whether the outcome is detection, exact image-level matching, or the downstream count/layout rule.
+5. For a rerun, use the matching source images, weights and environment. A saved graph can be inspected without evidence of a fresh run.
+
 Use the same image and confidence threshold for the raw and filtered runs.
 
 Compare predicted boxes with the same annotations.
