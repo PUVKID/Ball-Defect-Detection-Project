@@ -1,0 +1,45 @@
+# Presentation 1 · Twelve main slides and an appendix
+
+[Project overview](../../README.md#all-revisions) · [한국어](../../../docs/revisions/talk-1.md) · [Manuscript status](../../../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
+
+[1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
+
+<a id="reading-level-1"></a>
+
+## LEVEL 1 · Beginner
+
+The first presentation organizes the filter study into twelve main slides and three appendix slides.
+
+[Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-1) · [Next stage](talk-2.md#user-content-reading-level-1)
+
+<a id="reading-level-2"></a>
+
+## LEVEL 2 · Explorer
+
+The main presentation was allocated 600 seconds. The appendix supports follow-up discussion.
+
+[Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-2) · [Next stage](talk-2.md#user-content-reading-level-2)
+
+<a id="reading-level-3"></a>
+
+## LEVEL 3 · Practitioner
+
+Read the slide sequence to see how data, methods and results were introduced before the limitations.
+
+[Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-3) · [Next stage](talk-2.md#user-content-reading-level-3)
+
+<a id="reading-level-4"></a>
+
+## LEVEL 4 · Advanced
+
+The presentation adapts the existing manuscript tables and figures for a different format.
+
+[Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-4) · [Next stage](talk-2.md#user-content-reading-level-4)
+
+<a id="reading-level-5"></a>
+
+## LEVEL 5 · Expert
+
+The 600-second allocation is a target for the prepared slides. Actual delivery time and presentation outcomes require separate observation.
+
+[Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-5) · [Next stage](talk-2.md#user-content-reading-level-5)

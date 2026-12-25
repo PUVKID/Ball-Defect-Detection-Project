@@ -56,7 +56,7 @@ The other 19 slides, research values, script, and photos are unchanged.
 
 | Revision | Change | Materials |
 | :---: | :--- | :--- |
-| **Presentation Revision 7** | Remove supporting wording and guide lines from the final slide | [PPTX/PDF](../발표자료/7차) · [Details (Korean source)](../docs/revisions/talk-7.md) · [Previous comparison (Korean source)](../docs/revision-diffs/talk-7.md) |
+| **Presentation Revision 7** | Remove supporting wording and guide lines from the final slide | [PPTX/PDF](../발표자료/7차) · [Details · English guide](docs/revisions/talk-7.md) · [한국어](../docs/revisions/talk-7.md) · [Previous comparison (Korean source)](../docs/revision-diffs/talk-7.md) |
 
 Use it with the [Revision 5 script, questions/answers, research guide, photo collection, and paper correction notice](../발표자료/5차). The earlier Revision 6 presentation is also preserved.
 
@@ -70,7 +70,7 @@ Revision 6 changes the visual presentation of the same study; it adds no new tra
 
 | Revision | Changes | Materials |
 | :--- | :--- | :--- |
-| **[Presentation Revision 6 (Korean source)](../docs/revisions/talk-6.md)** | Part divisions, connector diagrams, filter colors, and series identification | [Materials](../발표자료/6차) · [Details (Korean source)](../docs/revisions/talk-6.md) · [Previous comparison (Korean source)](../docs/revision-diffs/talk-6.md) |
+| **[Presentation Revision 6 · English guide](docs/revisions/talk-6.md) · [한국어](../docs/revisions/talk-6.md)** | Part divisions, connector diagrams, filter colors, and series identification | [Materials](../발표자료/6차) · [Details (Korean source)](../docs/revisions/talk-6.md) · [Previous comparison (Korean source)](../docs/revision-diffs/talk-6.md) |
 
 Use the [Revision 5 materials](../발표자료/5차) for the script, anticipated questions, research guide, filter-photo collection, and paper correction notice. The existing paper and raw experiment values are preserved.
 
@@ -84,7 +84,7 @@ This revision improves communication and readability of saved results; it adds n
 
 | Revision | Changes | Materials |
 | :--- | :--- | :--- |
-| **[Presentation Revision 5 (Korean source)](../docs/revisions/talk-5.md)** | Readability redesign, 10-minute script, anticipated questions/answers, and research-understanding materials | [Materials](../발표자료/5차) · [Details (Korean source)](../docs/revisions/talk-5.md) · [Previous comparison (Korean source)](../docs/revision-diffs/talk-5.md) |
+| **[Presentation Revision 5 · English guide](docs/revisions/talk-5.md) · [한국어](../docs/revisions/talk-5.md)** | Readability redesign, 10-minute script, anticipated questions/answers, and research-understanding materials | [Materials](../발표자료/5차) · [Details (Korean source)](../docs/revisions/talk-5.md) · [Previous comparison (Korean source)](../docs/revision-diffs/talk-5.md) |
 
 The study concerns **detecting ball objects in images**.
 
@@ -170,21 +170,23 @@ These are separate from research-experiment revisions; their public folders reta
 
 ## All revisions
 
+[English reading guides for the manuscript, presentations and code](#reading-guides-by-material)
+
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
-| **[Paper Revision 1 (Korean source)](../docs/revisions/paper-1.md)** | <a id="layout18-table-4-row-1-field-1"></a>The initial manuscript compares single and combined filters for YOLO ball detection under varied image conditions. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-1.diff) |
-| **[Paper Revision 2 (Korean source)](../docs/revisions/paper-2.md)** | A manuscript stage refining sentences and wording under the same title and research settings as Revision 1. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-2.diff) |
-| **[Paper Revision 3 (Korean source)](../docs/revisions/paper-3.md)** | <a id="layout18-table-4-row-3-field-1"></a>This stage specifies the title as a comparison of single/combined preprocessing filters for YOLOv8n-based ball detection and expands interpretation of conditions and results. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-3.diff) |
-| [Paper Revision 4 · Review tools (Korean source)](../docs/revisions/paper-4.md) | <a id="layout18-table-4-row-4-field-1"></a>A review-tool stage comparing manuscript tables, figures, and text with saved full-precision results, rather than training a new model. | [Folder](../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-4-%EC%97%B4%EB%9E%8C.md) |
-| [Paper Revision 5 · Reconstruction package (Korean source)](../docs/revisions/paper-5.md) | <a id="layout18-table-4-row-5-field-1"></a>This stage organizes preserved result tables/notebooks into paper figures, reference code, and a delivery package.<br>Retraining models and redrawing saved results use separate workflows. | [Folder](../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%BD%94%EB%93%9C)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-5-%EC%97%B4%EB%9E%8C.md) |
-| [Final manuscript · 3-page/5-page/summary (Korean source)](../docs/revisions/paper-final.md) | <a id="layout18-table-4-row-6-field-1"></a>The final stage organizes a 3-page abridgment, 5-page full manuscript, and separate summary of the same study.<br>The current complete 5-page manuscript and matching HWP remain local; check writing/publication status in the public guide. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-final-%EC%97%B4%EB%9E%8C.md) |
-| **[Presentation Revision 1 (Korean source)](../docs/revisions/talk-1.md)** | Initial presentation explaining the filter study in 12 main slides over 600 seconds plus 3 appendix slides. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/1%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-1.diff) |
-| **[Presentation Revision 2 (Korean source)](../docs/revisions/talk-2.md)** | Separate filter-comparison photos from explanations and reorganize a 20-slide·600-second main talk. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/2%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-2.diff) |
-| **[Presentation Revision 3 (Korean source)](../docs/revisions/talk-3.md)** | Preserve Revision 2's 20-slide content/timing while improving transparent university-mark assets and delivery consistency. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/3%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-3.diff) |
-| **[Presentation Revision 4 (Korean source)](../docs/revisions/talk-4.md)** | <a id="layout18-table-4-row-10-field-1"></a>A complete script refining spoken/transitional sentences and allocating target time to match Revision 3's 20-slide order.<br>This is not a new training or experiment stage. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/4%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-4.diff) |
-| **[Final presentation (Korean source)](../docs/revisions/talk-final.md)** | <a id="layout18-table-4-row-11-field-1"></a>The complete 20-slide PDF/PPTX explains single/combined filters and noise/seed results.<br>It communicates the same study for a presentation purpose distinct from the paper. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EC%B5%9C%EC%A2%85)<br>[Full comparison](../docs/revision-diffs/talk-final.diff) |
-| **[Final (Korean source)](../docs/revisions/code-final.md)** | <a id="layout18-table-4-row-12-field-1"></a>A notebook organizing similar-image groups/cross-validation and calculating filter-specific YOLO detection, ball matching, regional count decisions, and additional diagnostics. | [Folder](../%EC%B5%9C%EC%A2%85)<br>[Full comparison (Korean source)](../docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md) |
-| [Earlier Docker experiments and result tables (Korean source)](../docs/revisions/legacy.md) | <a id="layout18-table-4-row-13-field-1"></a>Materials combining earlier single/combined-filter notebooks with saved CSV, JSON, and graphs.<br>Inspecting saved tables and performing new training are separate workflows. | [Folder](../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/%EB%B6%88%EB%9F%89%EA%B2%80%EC%B6%9C%EC%8B%A4%ED%97%98)<br>[Full comparison (Korean source)](../docs/revision-diffs/legacy-%EC%97%B4%EB%9E%8C.md) |
+| **[Paper Revision 1 · English guide](docs/revisions/paper-1.md) · [한국어](../docs/revisions/paper-1.md)** | <a id="layout18-table-4-row-1-field-1"></a>The initial manuscript compares single and combined filters for YOLO ball detection under varied image conditions. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-1.diff) |
+| **[Paper Revision 2 · English guide](docs/revisions/paper-2.md) · [한국어](../docs/revisions/paper-2.md)** | A manuscript stage refining sentences and wording under the same title and research settings as Revision 1. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-2.diff) |
+| **[Paper Revision 3 · English guide](docs/revisions/paper-3.md) · [한국어](../docs/revisions/paper-3.md)** | <a id="layout18-table-4-row-3-field-1"></a>This stage specifies the title as a comparison of single/combined preprocessing filters for YOLOv8n-based ball detection and expands interpretation of conditions and results. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/paper-3.diff) |
+| [Paper Revision 4 · Review tools · English guide](docs/revisions/paper-4.md) · [한국어](../docs/revisions/paper-4.md) | <a id="layout18-table-4-row-4-field-1"></a>A review-tool stage comparing manuscript tables, figures, and text with saved full-precision results, rather than training a new model. | [Folder](../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-4-%EC%97%B4%EB%9E%8C.md) |
+| [Paper Revision 5 · Reconstruction package · English guide](docs/revisions/paper-5.md) · [한국어](../docs/revisions/paper-5.md) | <a id="layout18-table-4-row-5-field-1"></a>This stage organizes preserved result tables/notebooks into paper figures, reference code, and a delivery package.<br>Retraining models and redrawing saved results use separate workflows. | [Folder](../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%BD%94%EB%93%9C)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-5-%EC%97%B4%EB%9E%8C.md) |
+| [Final manuscript · 3-page/5-page/summary · English guide](docs/revisions/paper-final.md) · [한국어](../docs/revisions/paper-final.md) | <a id="layout18-table-4-row-6-field-1"></a>The final stage organizes a 3-page abridgment, 5-page full manuscript, and separate summary of the same study.<br>The current complete 5-page manuscript and matching HWP remain local; check writing/publication status in the public guide. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/revision-diffs/paper-final-%EC%97%B4%EB%9E%8C.md) |
+| **[Presentation Revision 1 · English guide](docs/revisions/talk-1.md) · [한국어](../docs/revisions/talk-1.md)** | Initial presentation explaining the filter study in 12 main slides over 600 seconds plus 3 appendix slides. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/1%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-1.diff) |
+| **[Presentation Revision 2 · English guide](docs/revisions/talk-2.md) · [한국어](../docs/revisions/talk-2.md)** | Separate filter-comparison photos from explanations and reorganize a 20-slide·600-second main talk. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/2%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-2.diff) |
+| **[Presentation Revision 3 · English guide](docs/revisions/talk-3.md) · [한국어](../docs/revisions/talk-3.md)** | Preserve Revision 2's 20-slide content/timing while improving transparent university-mark assets and delivery consistency. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/3%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-3.diff) |
+| **[Presentation Revision 4 · English guide](docs/revisions/talk-4.md) · [한국어](../docs/revisions/talk-4.md)** | <a id="layout18-table-4-row-10-field-1"></a>A complete script refining spoken/transitional sentences and allocating target time to match Revision 3's 20-slide order.<br>This is not a new training or experiment stage. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/4%EC%B0%A8)<br>[Full comparison](../docs/revision-diffs/talk-4.diff) |
+| **[Final presentation · English guide](docs/revisions/talk-final.md) · [한국어](../docs/revisions/talk-final.md)** | <a id="layout18-table-4-row-11-field-1"></a>The complete 20-slide PDF/PPTX explains single/combined filters and noise/seed results.<br>It communicates the same study for a presentation purpose distinct from the paper. | [Folder](../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EC%B5%9C%EC%A2%85)<br>[Full comparison](../docs/revision-diffs/talk-final.diff) |
+| **[Final · English guide](docs/revisions/code-final.md) · [한국어](../docs/revisions/code-final.md)** | <a id="layout18-table-4-row-12-field-1"></a>A notebook organizing similar-image groups/cross-validation and calculating filter-specific YOLO detection, ball matching, regional count decisions, and additional diagnostics. | [Folder](../%EC%B5%9C%EC%A2%85)<br>[Full comparison (Korean source)](../docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md) |
+| [Earlier Docker experiments and result tables · English guide](docs/revisions/legacy.md) · [한국어](../docs/revisions/legacy.md) | <a id="layout18-table-4-row-13-field-1"></a>Materials combining earlier single/combined-filter notebooks with saved CSV, JSON, and graphs.<br>Inspecting saved tables and performing new training are separate workflows. | [Folder](../%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/%EB%B6%88%EB%9F%89%EA%B2%80%EC%B6%9C%EC%8B%A4%ED%97%98)<br>[Full comparison (Korean source)](../docs/revision-diffs/legacy-%EC%97%B4%EB%9E%8C.md) |
 
 <a name="introduction"></a>
 
@@ -934,3 +936,22 @@ Redrawing figures/tables differs from retraining a detector. These materials do 
 [Changes to the revision guides (Korean source)](../docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 
 </details>
+
+## Reading guides by material
+
+- [Manuscript 1 · Initial filter comparison](docs/revisions/paper-1.md) · [한국어](../docs/revisions/paper-1.md)
+- [Manuscript 2 · Wording and presentation](docs/revisions/paper-2.md) · [한국어](../docs/revisions/paper-2.md)
+- [Manuscript 3 · YOLOv8n experiment details](docs/revisions/paper-3.md) · [한국어](../docs/revisions/paper-3.md)
+- [Manuscript 4 · Checking tables and supporting records](docs/revisions/paper-4.md) · [한국어](../docs/revisions/paper-4.md)
+- [Manuscript 5 · Reconstructing figures from saved results](docs/revisions/paper-5.md) · [한국어](../docs/revisions/paper-5.md)
+- [Final manuscript · Full version and earlier variants](docs/revisions/paper-final.md) · [한국어](../docs/revisions/paper-final.md)
+- [Presentation 1 · Twelve main slides and an appendix](docs/revisions/talk-1.md) · [한국어](../docs/revisions/talk-1.md)
+- [Presentation 2 · Twenty-slide comparison](docs/revisions/talk-2.md) · [한국어](../docs/revisions/talk-2.md)
+- [Presentation 3 · Visual assets and consistency](docs/revisions/talk-3.md) · [한국어](../docs/revisions/talk-3.md)
+- [Earlier final presentation · Twenty-slide PDF/PPTX](docs/revisions/talk-final.md) · [한국어](../docs/revisions/talk-final.md)
+- [Presentation 4 · Script and transitions](docs/revisions/talk-4.md) · [한국어](../docs/revisions/talk-4.md)
+- [Presentation 5 · Readability and rehearsal materials](docs/revisions/talk-5.md) · [한국어](../docs/revisions/talk-5.md)
+- [Presentation 6 · Research diagrams and filter colors](docs/revisions/talk-6.md) · [한국어](../docs/revisions/talk-6.md)
+- [Presentation 7 · Closing-slide cleanup](docs/revisions/talk-7.md) · [한국어](../docs/revisions/talk-7.md)
+- [Final notebook · Detection and count-rule diagnostics](docs/revisions/code-final.md) · [한국어](../docs/revisions/code-final.md)
+- [Earlier Docker runs · Preserved experiment results](docs/revisions/legacy.md) · [한국어](../docs/revisions/legacy.md)

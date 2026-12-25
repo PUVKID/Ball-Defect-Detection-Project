@@ -21,6 +21,8 @@
 
 ## 레벨 1 · 입문
 
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-1)
+
 ### LEVEL 1 · 감사 인사에 집중하는 마지막 장
 
 **변경 대상은 마지막 장의 보조 문구와 안내입니다.**
@@ -50,6 +52,8 @@
 
 ## 레벨 2 · 초급
 
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-2)
+
 ### LEVEL 2 · 마무리 화면의 정보 우선순위
 
 **변경 대상은 마지막 장의 보조 문구와 안내입니다.**
@@ -77,6 +81,8 @@
 
 ## 레벨 3 · 중급
 
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-3)
+
 ### LEVEL 3 · 현재 파일과 기존 연습 자료의 연결
 
 변경 대상은 마지막 장의 보조 문구와 안내입니다. 7차 PPTX는 편집·상영 원본이고 PDF는 같은 슬라이드의 열람 본입니다.
@@ -103,6 +109,8 @@
 <a id="level-4---advanced"></a>
 
 ## 레벨 4 · 고급
+
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 마지막 슬라이드로 제한한 수정 경계
 
@@ -132,6 +140,8 @@ PPTX의 슬라이드 내용과 PDF 렌더링을 대조하며 마지막 장의 �
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-5)
 
 ### LEVEL 5 · 패키지 차이와 연구 근거의 불변성
 

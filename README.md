@@ -66,7 +66,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 | 차수 | 바뀐 부분 | 자료 |
 | :---: | :--- | :--- |
-| **[발표자료 6차](docs/revisions/talk-6.md)** | 파트 구분 · 연결선 도식 · 필터 색 · 계열 식별 | [자료](발표자료/6차) · [상세](docs/revisions/talk-6.md) · [직전 비교](docs/revision-diffs/talk-6.md) |
+| **[발표자료 6차](docs/revisions/talk-6.md)** · [English](en/docs/revisions/talk-6.md) | 파트 구분 · 연결선 도식 · 필터 색 · 계열 식별 | [자료](발표자료/6차) · [상세](docs/revisions/talk-6.md) · [직전 비교](docs/revision-diffs/talk-6.md) |
 
 대본·예상 질문·연구 이해 자료·필터 사진모음·논문 정정 안내는 [5차 자료](발표자료/5차)를 함께 사용합니다. 기존 논문과 실험 원값은 보존했습니다.
 
@@ -80,7 +80,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 | 차수 | 달라진 점 | 자료 |
 | :---: | :--- | :--- |
-| **[발표자료 5차](docs/revisions/talk-5.md)** | 발표 가독성 재구성·10분 대본·예상 질문·답변·연구 이해 자료 | [자료](발표자료/5차) · [상세](docs/revisions/talk-5.md) · [직전 비교](docs/revision-diffs/talk-5.md) |
+| **[발표자료 5차](docs/revisions/talk-5.md)** · [English](en/docs/revisions/talk-5.md) | 발표 가독성 재구성·10분 대본·예상 질문·답변·연구 이해 자료 | [자료](발표자료/5차) · [상세](docs/revisions/talk-5.md) · [직전 비교](docs/revision-diffs/talk-5.md) |
 
 연구 대상은 사진 속 **볼 객체의 검출**입니다.
 
@@ -166,19 +166,19 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :--- | :--- | :---: |
-| **[논문 1차](docs/revisions/paper-1.md)** | <a id="layout18-table-4-row-1-field-1"></a>다양한 영상 조건에서 YOLO 볼 검출을 위한 단일·복합 필터의 성능 비교를 정리한 초기 원고입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-1.diff) |
-| **[논문 2차](docs/revisions/paper-2.md)** | 1차와 같은 제목·연구 설정 아래 문장과 표현을 다듬은 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-2.diff) |
-| **[논문 3차](docs/revisions/paper-3.md)** | <a id="layout18-table-4-row-3-field-1"></a>제목을 YOLOv8n 기반 볼 검출의 단일·복합 전처리 필터 비교로 정리하고 조건·결과 해석을 확장한 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-3.diff) |
-| **[논문 4차 · 검토 도구](docs/revisions/paper-4.md)** | <a id="layout18-table-4-row-4-field-1"></a>새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools)<br>[전체 비교](docs/revision-diffs/paper-4-%EC%97%B4%EB%9E%8C.md) |
-| **[논문 5차 · 재구성 패키지](docs/revisions/paper-5.md)** | <a id="layout18-table-4-row-5-field-1"></a>보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. | [폴더](%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%BD%94%EB%93%9C)<br>[전체 비교](docs/revision-diffs/paper-5-%EC%97%B4%EB%9E%8C.md) |
-| **[논문 최종 · 3장/5장/요약](docs/revisions/paper-final.md)** | <a id="layout18-table-4-row-6-field-1"></a>같은 연구의 3쪽 축약본·5쪽 전체본·별도 요약을 정리한 최종 단계입니다.<br>현재 5쪽 전체 원고와 같은 판의 HWP는 로컬에 보존하며 공개 안내에서는 작성·게재 상태를 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-final-%EC%97%B4%EB%9E%8C.md) |
-| **[발표자료 1차](docs/revisions/talk-1.md)** | 필터 비교 연구를 12장 본 발표 600초와 3장 부록으로 설명한 초기 발표 구성입니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/1%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-1.diff) |
-| **[발표자료 2차](docs/revisions/talk-2.md)** | 필터 비교 사진과 설명을 나누고 20장·600초 본 발표로 재배치한 단계입니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/2%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-2.diff) |
-| **[발표자료 3차](docs/revisions/talk-3.md)** | 2차의 20장 내용·시간을 유지하면서 투명 학교 마크와 전달 자산의 일치를 보강한 단계입니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/3%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-3.diff) |
-| **[발표자료 4차](docs/revisions/talk-4.md)** | <a id="layout18-table-4-row-10-field-1"></a>3차의 20장 슬라이드 순서에 맞춰 발화·전환 문장을 다듬고 목표 시간을 배분한 전체 발표 대본입니다.<br>슬라이드를 새로 학습하거나 실험한 단계가 아닙니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/4%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-4.diff) |
-| **[발표자료 최종](docs/revisions/talk-final.md)** | <a id="layout18-table-4-row-11-field-1"></a>단일·복합 필터와 잡음·시드 결과를 20장으로 설명하는 완성 발표 PDF/PPTX입니다.<br>논문과 다른 목적의 발표 자료로 같은 연구의 흐름을 전달합니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EC%B5%9C%EC%A2%85)<br>[전체 비교](docs/revision-diffs/talk-final.diff) |
-| **[최종](docs/revisions/code-final.md)** | <a id="layout18-table-4-row-12-field-1"></a>유사 영상 그룹과 교차검증을 구성하고 전처리 필터별 YOLO 검출, 볼 일치, 영역별 개수 판정과 추가 진단을 함께 계산하는 노트북입니다. | [폴더](%EC%B5%9C%EC%A2%85)<br>[전체 비교](docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md) |
-| **[이전 도커 실험·기존 결과표](docs/revisions/legacy.md)** | <a id="layout18-table-4-row-13-field-1"></a>단일·복합 필터 실험의 이전 노트북과 저장된 CSV·JSON·그래프를 함께 읽는 자료입니다.<br>결과표를 확인하는 경로와 새 학습을 수행하는 경로를 나누어 사용합니다. | [폴더](%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/%EB%B6%88%EB%9F%89%EA%B2%80%EC%B6%9C%EC%8B%A4%ED%97%98)<br>[전체 비교](docs/revision-diffs/legacy-%EC%97%B4%EB%9E%8C.md) |
+| **[논문 1차](docs/revisions/paper-1.md)** · [English](en/docs/revisions/paper-1.md) | <a id="layout18-table-4-row-1-field-1"></a>다양한 영상 조건에서 YOLO 볼 검출을 위한 단일·복합 필터의 성능 비교를 정리한 초기 원고입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-1.diff) |
+| **[논문 2차](docs/revisions/paper-2.md)** · [English](en/docs/revisions/paper-2.md) | 1차와 같은 제목·연구 설정 아래 문장과 표현을 다듬은 원고 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-2.diff) |
+| **[논문 3차](docs/revisions/paper-3.md)** · [English](en/docs/revisions/paper-3.md) | <a id="layout18-table-4-row-3-field-1"></a>제목을 YOLOv8n 기반 볼 검출의 단일·복합 전처리 필터 비교로 정리하고 조건·결과 해석을 확장한 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-3.diff) |
+| **[논문 4차 · 검토 도구](docs/revisions/paper-4.md)** · [English](en/docs/revisions/paper-4.md) | <a id="layout18-table-4-row-4-field-1"></a>새 모델을 학습하는 대신 원고의 표·그림·문장과 저장된 원정밀도 결과를 대조한 검토 도구 단계입니다. | [폴더](%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools)<br>[전체 비교](docs/revision-diffs/paper-4-%EC%97%B4%EB%9E%8C.md) |
+| **[논문 5차 · 재구성 패키지](docs/revisions/paper-5.md)** · [English](en/docs/revisions/paper-5.md) | <a id="layout18-table-4-row-5-field-1"></a>보존된 결과표와 노트북을 논문용 도표·참조 코드·전달 패키지로 구성한 단계입니다.<br>모델을 다시 학습하는 경로와 저장 결과를 다시 그리는 경로를 분리합니다. | [폴더](%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%BD%94%EB%93%9C)<br>[전체 비교](docs/revision-diffs/paper-5-%EC%97%B4%EB%9E%8C.md) |
+| **[논문 최종 · 3쪽/5쪽/요약](docs/revisions/paper-final.md)** · [English](en/docs/revisions/paper-final.md) | <a id="layout18-table-4-row-6-field-1"></a>같은 연구의 3쪽 축약본·5쪽 전체본·별도 요약을 정리한 최종 단계입니다.<br>현재 5쪽 전체 원고와 같은 판의 HWP는 로컬에 보존하며 공개 안내에서는 작성·게재 상태를 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/paper-final-%EC%97%B4%EB%9E%8C.md) |
+| **[발표자료 1차](docs/revisions/talk-1.md)** · [English](en/docs/revisions/talk-1.md) | 필터 비교 연구를 12장 본 발표 600초와 3장 부록으로 설명한 초기 발표 구성입니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/1%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-1.diff) |
+| **[발표자료 2차](docs/revisions/talk-2.md)** · [English](en/docs/revisions/talk-2.md) | 필터 비교 사진과 설명을 나누고 20장·600초 본 발표로 재배치한 단계입니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/2%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-2.diff) |
+| **[발표자료 3차](docs/revisions/talk-3.md)** · [English](en/docs/revisions/talk-3.md) | 2차의 20장 내용·시간을 유지하면서 투명 학교 마크와 전달 자산의 일치를 보강한 단계입니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/3%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-3.diff) |
+| **[발표자료 4차](docs/revisions/talk-4.md)** · [English](en/docs/revisions/talk-4.md) | <a id="layout18-table-4-row-10-field-1"></a>3차의 20장 슬라이드 순서에 맞춰 발화·전환 문장을 다듬고 목표 시간을 배분한 전체 발표 대본입니다.<br>슬라이드를 새로 학습하거나 실험한 단계가 아닙니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/4%EC%B0%A8)<br>[전체 비교](docs/revision-diffs/talk-4.diff) |
+| **[발표자료 최종](docs/revisions/talk-final.md)** · [English](en/docs/revisions/talk-final.md) | <a id="layout18-table-4-row-11-field-1"></a>단일·복합 필터와 잡음·시드 결과를 20장으로 설명하는 완성 발표 PDF/PPTX입니다.<br>논문과 다른 목적의 발표 자료로 같은 연구의 흐름을 전달합니다. | [폴더](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EC%B5%9C%EC%A2%85)<br>[전체 비교](docs/revision-diffs/talk-final.diff) |
+| **[최종](docs/revisions/code-final.md)** · [English](en/docs/revisions/code-final.md) | <a id="layout18-table-4-row-12-field-1"></a>유사 영상 그룹과 교차검증을 구성하고 전처리 필터별 YOLO 검출, 볼 일치, 영역별 개수 판정과 추가 진단을 함께 계산하는 노트북입니다. | [폴더](%EC%B5%9C%EC%A2%85)<br>[전체 비교](docs/revision-diffs/code-final-%EC%97%B4%EB%9E%8C.md) |
+| **[이전 도커 실험·기존 결과표](docs/revisions/legacy.md)** · [English](en/docs/revisions/legacy.md) | <a id="layout18-table-4-row-13-field-1"></a>단일·복합 필터 실험의 이전 노트북과 저장된 CSV·JSON·그래프를 함께 읽는 자료입니다.<br>결과표를 확인하는 경로와 새 학습을 수행하는 경로를 나누어 사용합니다. | [폴더](%EC%9D%B4%EC%A0%84%20%EB%8F%84%EC%BB%A4%20%EC%8B%A4%ED%97%98/%EB%B6%88%EB%9F%89%EA%B2%80%EC%B6%9C%EC%8B%A4%ED%97%98)<br>[전체 비교](docs/revision-diffs/legacy-%EC%97%B4%EB%9E%8C.md) |
 
 <a name="introduction"></a>
 

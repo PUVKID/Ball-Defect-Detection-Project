@@ -21,6 +21,8 @@
 
 ## 레벨 1 · 입문
 
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-1)
+
 ### LEVEL 1 · 발표 그림을 읽기 쉽게 정리
 
 **같은 연구를 설명하는 20장 발표의 시각 표현을 개정했습니다.**
@@ -60,6 +62,8 @@
 <a id="level-2---explorer"></a>
 
 ## 레벨 2 · 초급
+
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-2)
 
 ### LEVEL 2 · 연구 이야기와 비교 대상을 구분
 
@@ -101,6 +105,8 @@
 
 ## 레벨 3 · 중급
 
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-3)
+
 ### LEVEL 3 · 발표 파일과 연습 자료를 함께 사용
 
 같은 연구를 설명하는 20장 발표의 시각 표현을 개정했습니다. 6차 PPTX는 편집·상영용이고 PDF는 동일한 슬라이드의 열람 본입니다. 20장 순서와 장별 발화 내용은 유지하여 5차 대본을 같이 사용합니다.
@@ -136,6 +142,8 @@
 <a id="level-4---advanced"></a>
 
 ## 레벨 4 · 고급
+
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 시각 표현의 변경 경계
 
@@ -176,6 +184,8 @@
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-5)
 
 ### LEVEL 5 · 데이터 불변성과 해석 범위를 대조
 

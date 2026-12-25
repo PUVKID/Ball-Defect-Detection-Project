@@ -17,6 +17,8 @@
 
 ## LEVEL 1 - Beginner
 
+[English · same level](../../en/docs/revisions/paper-final.md#user-content-reading-level-1)
+
 <a id="semantic-local-paper-final-level-1"></a>
 
 | 항목 | 이 차수의 내용 |
@@ -55,6 +57,8 @@
 
 ## LEVEL 2 - Explorer
 
+[English · same level](../../en/docs/revisions/paper-final.md#user-content-reading-level-2)
+
 <a id="semantic-local-paper-final-level-2"></a>
 
 | 항목 | 이 차수의 내용 |
@@ -86,6 +90,8 @@
 <a id="reading-level-3"></a>
 
 ## LEVEL 3 - Practitioner
+
+[English · same level](../../en/docs/revisions/paper-final.md#user-content-reading-level-3)
 
 <a id="semantic-local-paper-final-level-3"></a>
 
@@ -123,6 +129,8 @@
 
 ## LEVEL 4 - Advanced
 
+[English · same level](../../en/docs/revisions/paper-final.md#user-content-reading-level-4)
+
 <a id="semantic-local-paper-final-level-4"></a>
 
 | 항목 | 이 차수의 내용 |
@@ -154,6 +162,8 @@
 <a id="reading-level-5"></a>
 
 ## LEVEL 5 - Expert
+
+[English · same level](../../en/docs/revisions/paper-final.md#user-content-reading-level-5)
 
 <a id="semantic-local-paper-final-level-5"></a>
 

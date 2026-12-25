@@ -21,6 +21,8 @@
 
 ## 레벨 1 · 입문
 
+[English · same level](../../en/docs/revisions/talk-5.md#user-content-reading-level-1)
+
 ### LEVEL 1 · 사진 손질 방법을 비교한 발표
 
 **저장된 연구 결과를 발표에 맞게 다시 정리한 차수입니다.**
@@ -62,6 +64,8 @@ Original의 Strict Acc 94.8%는 500장 중 474장에서 볼을 빠뜨리거나 �
 <a id="level-2---explorer"></a>
 
 ## 레벨 2 · 초급
+
+[English · same level](../../en/docs/revisions/talk-5.md#user-content-reading-level-2)
 
 ### LEVEL 2 · 필터와 재학습의 관계
 
@@ -105,6 +109,8 @@ mAP50-95는 경계 상자의 위치와 검출을 여러 IoU 기준에서 평가�
 
 ## 레벨 3 · 중급
 
+[English · same level](../../en/docs/revisions/talk-5.md#user-content-reading-level-3)
+
 ### LEVEL 3 · 발표와 질의응답을 준비하는 순서
 
 **저장된 연구 결과를 발표에 맞게 다시 정리한 차수입니다.**
@@ -146,6 +152,8 @@ PPTX는 편집용, 같은 발표 PDF는 열람·상영 확인용입니다.
 <a id="level-4---advanced"></a>
 
 ## 레벨 4 · 고급
+
+[English · same level](../../en/docs/revisions/talk-5.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 전달 구조와 결과의 경계
 
@@ -190,6 +198,8 @@ Gamma의 일반 조건 반복 평가가 없어 안정적인 우위라고 단정�
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+[English · same level](../../en/docs/revisions/talk-5.md#user-content-reading-level-5)
 
 ### LEVEL 5 · 평가 프로토콜과 재현 한계
 
