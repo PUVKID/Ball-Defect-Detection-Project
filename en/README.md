@@ -138,7 +138,7 @@ These are separate from research-experiment revisions; their public folders reta
 
 [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -223,7 +223,7 @@ flowchart LR
     H --> I
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a id="-저장소-구성"></a>
 
@@ -317,7 +317,7 @@ The notebook begins with early development experiments and later adds cross-vali
 | <a id="layout18-table-7-row-3"></a> Combined filters | Invert+CLAHE, Blur+Otsu, Sobel+Invert, HistEq+Emboss, Unsharp+Sobel |
 | <a id="layout18-table-7-row-4"></a> Additional diagnostics | Remove/add balls, vary decision thresholds, change distributions, and repeat across seeds |
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a id="-빠른-시작"></a>
 
@@ -337,7 +337,7 @@ python -m jupyter lab "최종/연구코드/ball_ok_ng_yolo_v7.ipynb"
 
 Original images, training weights, and a complete runtime must be prepared separately. The public files are not a package that immediately reproduces every experiment.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a id="-데이터-구성과-실험-설정"></a>
 

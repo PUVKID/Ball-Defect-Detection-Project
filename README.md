@@ -101,7 +101,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a id="-연구-핵심"></a>
+<div id="-연구-핵심"></div>
 
 ## 연구 요약
 
@@ -132,9 +132,9 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -147,7 +147,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 ---
 
-<a id="-논문과-최신-자료"></a>
+<div id="-논문과-최신-자료"></div>
 
 ## 논문과 최신 자료
 
@@ -160,7 +160,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -182,7 +182,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 <a name="introduction"></a>
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -213,9 +213,9 @@ flowchart LR
     H --> I
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
-<a id="-저장소-구성"></a>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -280,7 +280,7 @@ YOLOv8n 기반 볼 검출을 위한 단일 및 복합 전처리 필터의 성능
 
 <a name="implementation"></a>
 
-<a id="-주요-기술과-실험-구성"></a>
+<div id="-주요-기술과-실험-구성"></div>
 
 ## 주요 기술과 실험 구성
 
@@ -303,9 +303,9 @@ CLAHE는 clip limit 40·16×16 격자, Gamma는 0.3, Gaussian Blur는 σ20·121�
 | <a id="layout18-table-7-row-3"></a> 조합 필터 | Invert+CLAHE, Blur+Otsu, Sobel+Invert, HistEq+Emboss, Unsharp+Sobel |
 | <a id="layout18-table-7-row-4"></a> 추가 진단 | 볼 지우기·추가하기, 판정 임계값 변화, 분포 변화, 다중 시드 반복 |
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
-<a id="-빠른-시작"></a>
+<div id="-빠른-시작"></div>
 
 ## 빠른 시작
 
@@ -323,9 +323,9 @@ python -m jupyter lab "최종/연구코드/ball_ok_ng_yolo_v7.ipynb"
 
 원본 영상·학습 가중치·완성된 실행 환경은 별도로 준비해야 합니다. 공개 파일만으로 모든 실험을 즉시 재현할 수 있는 패키지는 아닙니다.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
-<a id="-데이터-구성과-실험-설정"></a>
+<div id="-데이터-구성과-실험-설정"></div>
 
 ## 데이터 구성과 실험 설정
 
@@ -353,7 +353,7 @@ DataSet/
 
 <a name="troubleshooting"></a>
 
-<a id="️-문제-해결"></a>
+<div id="️-문제-해결"></div>
 
 ## 문제 해결
 
@@ -369,7 +369,7 @@ DataSet/
 
 검출에서 판정까지, 조건을 나누어 비교합니다.
 
-<a id="-현재-첨부-문서"></a>
+<div id="-현재-첨부-문서"></div>
 
 ## 최신 문서와 변경 이력
 
@@ -387,7 +387,7 @@ DataSet/
 
 <a name="research-details"></a>
 
-<a id="-연구구현의-세부-흐름"></a>
+<div id="-연구구현의-세부-흐름"></div>
 
 ## 차수별 방법과 조건
 
