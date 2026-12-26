@@ -29,7 +29,7 @@
 
 [English · same level](../../en/docs/revisions/legacy.md#user-content-reading-level-1)
 
-[reading-level-1](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#reading-level-1)
+[reading-level-1](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#user-content-reading-level-1)
 
 <a id="semantic-local-legacy-level-1"></a>
 
@@ -47,7 +47,7 @@
 
 [English · same level](../../en/docs/revisions/legacy.md#user-content-reading-level-2)
 
-[reading-level-2](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#reading-level-2)
+[reading-level-2](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#user-content-reading-level-2)
 
 <a id="semantic-local-legacy-level-2"></a>
 
@@ -65,7 +65,7 @@
 
 [English · same level](../../en/docs/revisions/legacy.md#user-content-reading-level-3)
 
-[reading-level-3](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#reading-level-3)
+[reading-level-3](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#user-content-reading-level-3)
 
 <a id="semantic-local-legacy-level-3"></a>
 
@@ -83,7 +83,7 @@
 
 [English · same level](../../en/docs/revisions/legacy.md#user-content-reading-level-4)
 
-[reading-level-4](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#reading-level-4)
+[reading-level-4](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#user-content-reading-level-4)
 
 <a id="semantic-local-legacy-level-4"></a>
 
@@ -101,7 +101,7 @@
 
 [English · same level](../../en/docs/revisions/legacy.md#user-content-reading-level-5)
 
-[reading-level-5](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#reading-level-5)
+[reading-level-5](../%EC%83%81%EC%84%B8%EC%9E%90%EB%A3%8C/legacy_f40d4af3/%EB%B3%B8%EB%AC%B8_01.md#user-content-reading-level-5)
 
 <a id="semantic-local-legacy-level-5"></a>
 
