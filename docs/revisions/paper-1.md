@@ -19,7 +19,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-1) · [다음 · 논문 2차·같은 설정을 더 명확하게 설명한 원고](paper-2.md#user-content-reading-level-1)
 
 <a id="semantic-local-paper-1-level-1"></a>
 
@@ -53,7 +53,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-2) · [다음 · 논문 2차·같은 설정을 더 명확하게 설명한 원고](paper-2.md#user-content-reading-level-2)
 
 <a id="semantic-local-paper-1-level-2"></a>
 
@@ -89,7 +89,7 @@
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-3) · [다음 · 논문 2차·같은 설정을 더 명확하게 설명한 원고](paper-2.md#user-content-reading-level-3)
 
 <a id="semantic-local-paper-1-level-3"></a>
 
@@ -133,7 +133,7 @@
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-4) · [다음 · 논문 2차·같은 설정을 더 명확하게 설명한 원고](paper-2.md#user-content-reading-level-4)
 
 <a id="semantic-local-paper-1-level-4"></a>
 
@@ -169,7 +169,7 @@
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/paper-1.md#user-content-reading-level-5) · [다음 · 논문 2차·같은 설정을 더 명확하게 설명한 원고](paper-2.md#user-content-reading-level-5)
 
 <a id="semantic-local-paper-1-level-5"></a>
 

@@ -24,7 +24,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-1) · [이전 · 발표 자료 3차·투명 로고와 자산 보존](talk-3.md#user-content-reading-level-1) · [다음 · 발표 자료 4차·20장 순서에 맞춘 완성 대본](talk-4.md#user-content-reading-level-1)
 
 <a id="semantic-local-talk-final-level-1"></a>
 
@@ -66,7 +66,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-2) · [이전 · 발표 자료 3차·투명 로고와 자산 보존](talk-3.md#user-content-reading-level-2) · [다음 · 발표 자료 4차·20장 순서에 맞춘 완성 대본](talk-4.md#user-content-reading-level-2)
 
 <a id="semantic-local-talk-final-level-2"></a>
 
@@ -104,7 +104,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-3) · [이전 · 발표 자료 3차·투명 로고와 자산 보존](talk-3.md#user-content-reading-level-3) · [다음 · 발표 자료 4차·20장 순서에 맞춘 완성 대본](talk-4.md#user-content-reading-level-3)
 
 <a id="semantic-local-talk-final-level-3"></a>
 
@@ -146,7 +146,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-4) · [이전 · 발표 자료 3차·투명 로고와 자산 보존](talk-3.md#user-content-reading-level-4) · [다음 · 발표 자료 4차·20장 순서에 맞춘 완성 대본](talk-4.md#user-content-reading-level-4)
 
 <a id="semantic-local-talk-final-level-4"></a>
 
@@ -184,7 +184,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/talk-final.md#user-content-reading-level-5) · [이전 · 발표 자료 3차·투명 로고와 자산 보존](talk-3.md#user-content-reading-level-5) · [다음 · 발표 자료 4차·20장 순서에 맞춘 완성 대본](talk-4.md#user-content-reading-level-5)
 
 <a id="semantic-local-talk-final-level-5"></a>
 

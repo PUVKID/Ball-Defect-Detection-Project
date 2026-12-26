@@ -21,7 +21,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-1) · [다음 · 발표 자료 7차·마지막 감사 인사 장 정리](talk-7.md#user-content-reading-level-1)
 
 ### LEVEL 1 · 발표 그림을 읽기 쉽게 정리
 
@@ -63,7 +63,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-2) · [다음 · 발표 자료 7차·마지막 감사 인사 장 정리](talk-7.md#user-content-reading-level-2)
 
 ### LEVEL 2 · 연구 이야기와 비교 대상을 구분
 
@@ -105,7 +105,7 @@
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-3) · [다음 · 발표 자료 7차·마지막 감사 인사 장 정리](talk-7.md#user-content-reading-level-3)
 
 ### LEVEL 3 · 발표 파일과 연습 자료를 함께 사용
 
@@ -143,7 +143,7 @@
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-4) · [다음 · 발표 자료 7차·마지막 감사 인사 장 정리](talk-7.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 시각 표현의 변경 경계
 
@@ -185,7 +185,7 @@
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/talk-6.md#user-content-reading-level-5) · [다음 · 발표 자료 7차·마지막 감사 인사 장 정리](talk-7.md#user-content-reading-level-5)
 
 ### LEVEL 5 · 데이터 불변성과 해석 범위를 대조
 
