@@ -124,7 +124,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 <div align="center">
 
-![연구 원본 그림](%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EB%B3%B4%EC%A1%B4%ED%8C%A8%ED%82%A4%EC%A7%80/filter_paper_package_bold/%EA%B7%B8%EB%A6%BC/Figure_3.png)
+![노이즈 표준편차 0·40·80에서 원본과 필터별 mAP50–95를 비교한 히트맵](%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EB%B3%B4%EC%A1%B4%ED%8C%A8%ED%82%A4%EC%A7%80/filter_paper_package_bold/%EA%B7%B8%EB%A6%BC/Figure_3.png)
 
 </div>
 

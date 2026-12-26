@@ -130,7 +130,7 @@ These are separate from research-experiment revisions; their public folders reta
 
 <div align="center">
 
-![Original research figure](../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EB%B3%B4%EC%A1%B4%ED%8C%A8%ED%82%A4%EC%A7%80/filter_paper_package_bold/%EA%B7%B8%EB%A6%BC/Figure_3.png)
+![Heatmap comparing mAP50–95 for unfiltered and filtered images at noise standard deviations 0, 40 and 80](../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EB%B3%B4%EC%A1%B4%ED%8C%A8%ED%82%A4%EC%A7%80/filter_paper_package_bold/%EA%B7%B8%EB%A6%BC/Figure_3.png)
 
 </div>
 
