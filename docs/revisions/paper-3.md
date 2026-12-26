@@ -1,6 +1,6 @@
 <!-- ky-reader:start -->
 <p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="paper-3.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-3.md">웹에서 보기 ↗</a></p>
-<p><a href="#user-content-reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-5">LEVEL 5</a></p>
+<p><a href="#user-content-reading-level-1">레벨 1 · 입문</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-2">레벨 2 · 초급</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-3">레벨 3 · 중급</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-4">레벨 4 · 고급</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-5">레벨 5 · 전문가</a></p>
 <!-- ky-reader:end -->
 
 <a id="-논문-3차--yolov8n-필터-비교-전체-원고"></a>
@@ -8,7 +8,7 @@
 # 논문 3차·YOLOv8n 필터 비교 전체 원고
 
 <!-- reading-levels17:start -->
-읽기 수준 · [LEVEL 1](#user-content-reading-level-1) · [LEVEL 2](#user-content-reading-level-2) · [LEVEL 3](#user-content-reading-level-3) · [LEVEL 4](#user-content-reading-level-4) · [LEVEL 5](#user-content-reading-level-5)
+읽기 수준 · [레벨 1 · 입문](#user-content-reading-level-1) · [레벨 2 · 초급](#user-content-reading-level-2) · [레벨 3 · 중급](#user-content-reading-level-3) · [레벨 4 · 고급](#user-content-reading-level-4) · [레벨 5 · 전문가](#user-content-reading-level-5)
 
 <details open>
 <summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
