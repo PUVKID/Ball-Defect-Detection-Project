@@ -15,7 +15,7 @@
 <details open>
 <summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 <a id="level-1---beginner"></a>
 
@@ -59,7 +59,7 @@ Original의 Strict Acc 94.8%는 500장 중 474장에서 볼을 빠뜨리거나 �
 <details>
 <summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 <a id="level-2---explorer"></a>
 
@@ -103,7 +103,7 @@ mAP50-95는 경계 상자의 위치와 검출을 여러 IoU 기준에서 평가�
 <details>
 <summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 <a id="level-3---practitioner"></a>
 
@@ -147,7 +147,7 @@ PPTX는 편집용, 같은 발표 PDF는 열람·상영 확인용입니다.
 <details>
 <summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 <a id="level-4---advanced"></a>
 
@@ -193,7 +193,7 @@ Gamma의 일반 조건 반복 평가가 없어 안정적인 우위라고 단정�
 <details>
 <summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 <a id="level-5---expert"></a>
 

@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The final manuscript record distinguishes a five-page full text, an earlier thre
 
 [Same level in Korean](../../../docs/revisions/paper-final.md#user-content-reading-level-1) · [Previous stage](paper-5.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ The full manuscript and its matching HWP are stored locally. This public guide d
 
 [Same level in Korean](../../../docs/revisions/paper-final.md#user-content-reading-level-2) · [Previous stage](paper-5.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ Use the public scope and correction notice when comparing the presentation with 
 
 [Same level in Korean](../../../docs/revisions/paper-final.md#user-content-reading-level-3) · [Previous stage](paper-5.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ The correction notice documents display rounding in three figure values and a re
 
 [Same level in Korean](../../../docs/revisions/paper-final.md#user-content-reading-level-4) · [Previous stage](paper-5.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

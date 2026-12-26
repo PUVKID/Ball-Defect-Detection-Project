@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The first presentation organizes the filter study into twelve main slides and th
 
 [Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-1) · [Next stage](talk-2.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ The main presentation was allocated 600 seconds. The appendix supports follow-up
 
 [Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-2) · [Next stage](talk-2.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ Read the slide sequence to see how data, methods and results were introduced bef
 
 [Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-3) · [Next stage](talk-2.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ The presentation adapts the existing manuscript tables and figures for a differe
 
 [Same level in Korean](../../../docs/revisions/talk-1.md#user-content-reading-level-4) · [Next stage](talk-2.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

@@ -18,7 +18,7 @@
 <details open>
 <summary><strong>레벨 1 · 입문 — 목적과 동작부터</strong></summary>
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 <a id="level-1---beginner"></a>
 
@@ -60,7 +60,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 <details>
 <summary><strong>레벨 2 · 초급 — 구성과 연결 원리</strong></summary>
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 <a id="level-2---explorer"></a>
 
@@ -98,7 +98,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 <details>
 <summary><strong>레벨 3 · 중급 — 준비·실행·결과 확인</strong></summary>
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 <a id="level-3---practitioner"></a>
 
@@ -140,7 +140,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 <details>
 <summary><strong>레벨 4 · 고급 — 구현·설계·실패 처리</strong></summary>
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 <a id="level-4---advanced"></a>
 
@@ -178,7 +178,7 @@ PDF는 읽기,PPTX 는 같은 발표의 편집 원본이며 4차 대본과 장�
 <details>
 <summary><strong>레벨 5 · 전문가 — 근거·프로토콜·한계 검토</strong></summary>
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 <a id="level-5---expert"></a>
 
