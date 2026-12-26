@@ -40,6 +40,13 @@ The reported setup retrains under the corresponding filter condition. Similar-im
 
 ## LEVEL 5 · Expert
 
-In the reported clean-image single-seed comparison, Gamma 0.3 reached 96.70% mAP50–95 and the original reached 96.53%. Those figures belong to that comparison.
+The manuscript compares Gamma 0.3 with unfiltered images in a single clean-image run.
+
+| Preprocessing | mAP50–95 |
+| --- | ---: |
+| Gamma 0.3 | 96.70% |
+| Original | 96.53% |
+
+The 0.17-percentage-point difference describes this run. The guide evaluates filter performance separately for other noise and seed conditions.
 
 [Same level in Korean](../../../docs/revisions/paper-1.md#user-content-reading-level-5) · [Next stage](paper-2.md#user-content-reading-level-5)

@@ -40,6 +40,13 @@ The layout and supporting files make the saved evidence easier to read. The figu
 
 ## LEVEL 5 · Expert
 
-Presentation materials and Q&A notes do not add a new performance measurement.
+The slides reuse the reported clean-image results. Read localization quality and the exact-count check as separate metrics.
+
+| Reported metric and condition | Value |
+| --- | ---: |
+| mAP50–95, Gamma versus Original, single seed | About 0.17 percentage points higher for Gamma |
+| Strict accuracy, Original | 94.8% (474 of 500 images) |
+
+Strict accuracy is the share of images with one-to-one ball matches by center distance and no missed or extra detections. These figures describe the comparison cited in the presentation.
 
 [Same level in Korean](../../../docs/revisions/talk-5.md#user-content-reading-level-5) · [Previous stage](talk-4.md#user-content-reading-level-5) · [Next stage](talk-6.md#user-content-reading-level-5)

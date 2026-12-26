@@ -40,6 +40,13 @@ A change in how a conclusion is expressed does not create a different data split
 
 ## LEVEL 5 · Expert
 
-Read the numbers as the same underlying experiment. Use the next draft for the more detailed explanation of noise, seed and filter conditions.
+This wording revision refers to the same clean-image, single-seed comparison as the first manuscript.
+
+| Preprocessing | mAP50–95 |
+| --- | ---: |
+| Gamma 0.3 | 96.70% |
+| Original | 96.53% |
+
+The reported difference is 0.17 percentage points. The next draft gives the noise, seed and filter settings needed to interpret other comparisons.
 
 [Same level in Korean](../../../docs/revisions/paper-2.md#user-content-reading-level-5) · [Previous stage](paper-1.md#user-content-reading-level-5) · [Next stage](paper-3.md#user-content-reading-level-5)

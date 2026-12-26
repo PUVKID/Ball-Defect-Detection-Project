@@ -40,6 +40,13 @@ The study uses 500 labeled images and grouped evaluation. Read ball-localization
 
 ## LEVEL 5 · Expert
 
-The draft expands the interpretation of the same line of research. Settings and split definitions are necessary when comparing the reported outcomes.
+The expanded manuscript distinguishes the clean-image, single-seed comparison from its repeated-seed summaries.
+
+| Preprocessing | mAP50–95 |
+| --- | ---: |
+| Gamma 0.3 | 96.70% |
+| Original | 96.53% |
+
+The 0.17-percentage-point gap is specific to that run. Compare split definitions and noise settings before interpreting other results.
 
 [Same level in Korean](../../../docs/revisions/paper-3.md#user-content-reading-level-5) · [Previous stage](paper-2.md#user-content-reading-level-5) · [Next stage](paper-4.md#user-content-reading-level-5)

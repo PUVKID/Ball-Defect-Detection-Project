@@ -40,6 +40,15 @@ The correction notice documents display rounding in three figure values and a re
 
 ## LEVEL 5 · Expert
 
-Writing is complete and publication remains pending. The shortened document and summary are presentation formats for the same study.
+Writing is complete and publication remains pending. The full text, abridgment and summary describe the same study.
+
+The public Korean guide records this clean-image, single-seed comparison:
+
+| Preprocessing | mAP50–95 |
+| --- | ---: |
+| Gamma 0.3 | 96.70% |
+| Original | 96.53% |
+
+The 0.17-percentage-point gap describes that comparison. The correction notice covers figure display rounding, while the saved measurements are preserved.
 
 [Same level in Korean](../../../docs/revisions/paper-final.md#user-content-reading-level-5) · [Previous stage](paper-5.md#user-content-reading-level-5)
