@@ -1,6 +1,6 @@
 <!-- ky-reader:start -->
 <p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="paper-2.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Ball-Defect-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fpaper-2.md">웹에서 보기 ↗</a></p>
-<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
+<p><a href="#user-content-reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#user-content-reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-논문-2차--같은-설정을-더-명확하게-설명한-원고"></a>
@@ -13,7 +13,7 @@
 <details open>
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 - Beginner
 
@@ -45,7 +45,7 @@
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 - Explorer
 
@@ -79,7 +79,7 @@
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 - Practitioner
 
@@ -117,7 +117,7 @@
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 - Advanced
 
@@ -151,7 +151,7 @@
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 - Expert
 
