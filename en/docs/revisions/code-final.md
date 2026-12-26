@@ -16,7 +16,7 @@ The notebook evaluates detected ball locations and computes a separate rule-base
 
 ## LEVEL 2 · Explorer
 
-The workflow groups similar images, trains under different preprocessing conditions and evaluates the held-out folds.
+The workflow groups similar images, trains under different preprocessing conditions and evaluates the held-out folds. The public configuration notes list 30 training epochs, five outer folds and a 10% inner validation split for filter training.
 
 [Same level in Korean](../../../docs/revisions/code-final.md#user-content-reading-level-2)
 
