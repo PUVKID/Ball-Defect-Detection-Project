@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-To follow the later slide sequence, open the [Revision 7 presentation PDF](../../../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/7%EC%B0%A8/%EC%B6%94%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C_%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C.pdf). It is also listed under the final presentation files.
+To follow the later slide sequence, open the [Revision 7 presentation PDF](../../../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/7%EC%B0%A8/%EC%B6%94%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C_%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C.pdf). The PDF in the final-presentation folder is byte-for-byte identical.
 
 <div id="reading-level-1"></div>
 
