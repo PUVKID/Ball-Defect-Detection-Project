@@ -198,7 +198,7 @@
 
 [목적](#purpose) · [기능](#features) · [입출력](#flow) · [구성](#files) · [준비](#setup) · [사용법](#usage) · [결과](#results) · [제약](#limits) · [변경](#changes)
 
-<a name="purpose"></a>
+<div id="purpose"></div>
 
 <a id="-이-단계에서-하는-일"></a>
 
@@ -208,7 +208,7 @@
 
 최종 전체 원고와 편집 원본은 로컬에 보존하며 공개하지 않습니다. 공개 가능한 코드·집계표·그림·스타일 함수는 보존합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a id="-주요-기능과-처리-방식"></a>
 
@@ -221,7 +221,7 @@
 | <a id="layout18-table-22-row-3"></a> 결과 재렌더 | render_saved_figures.py가 저장 JSON·CSV와 참조 노트북의 그림 함수를 이용합니다. |
 | <a id="layout18-table-22-row-4"></a> 입력 연결 | 재작성한 그림에 사용한 원자료 SHA를 기록하는 처리를 포함합니다. |
 
-<a name="flow"></a>
+<div id="flow"></div>
 
 <a id="-입력--처리--출력"></a>
 
@@ -233,7 +233,7 @@
 | **수치와 참조 스타일** | 막대·잡음 비교·조합 비교 그림 작성 | PNG/PDF 그래프 |
 | **참조 노트북·보존 패키지** | 같은 결과의 전달 구성 | 도표·코드·집계표 |
 
-<a name="files"></a>
+<div id="files"></div>
 
 <a id="-파일과-핵심-처리"></a>
 
@@ -261,7 +261,7 @@
 | <a id="layout18-table-25-row-3"></a> [논문/5차/원고변형/render_saved_figures.py](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%9B%90%EA%B3%A0%EB%B3%80%ED%98%95/render_saved_figures.py) | 소스: `main` |
 | <a id="layout18-table-25-row-4"></a> [논문/5차/코드/ball_ok_ng_yolo_v7_reference.ipynb](../../%EB%85%BC%EB%AC%B8/5%EC%B0%A8/%EC%BD%94%EB%93%9C/ball_ok_ng_yolo_v7_reference.ipynb) | 셀 4: `GpuSampler` · `__init__` · `run` · `stop`<br>셀 5: `plot_clean_bar`<br>셀 7: `read_yolo_boxes` · `list_dataset`<br>셀 9: `_ellipse` · `_locate_part_once` · `locate_part`<br>셀 11: `assign_region` · `judge_boxes`<br>셀 13: `_gt_worker`<br>셀 15: `find_dup_groups` · `find_root` |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a id="️-환경과-설정"></a>
 
@@ -274,7 +274,7 @@
 | <a id="layout18-table-26-row-3"></a> 인자 | paper_filter_figures: --results·--output |
 | <a id="layout18-table-26-row-4"></a> 재렌더 인자 | --results·--output·--notebook |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a id="-준비와-사용-순서"></a>
 
@@ -287,7 +287,7 @@
 3. 논문용 3개 그림 또는 저장 결과 전체 재렌더 중 목적에 맞는 스크립트를 선택합니다.
 4. 출력 그림의 값·조건명·표시 자릿수를 입력 표와 대조합니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a id="-결과를-읽는-방법"></a>
 
@@ -299,7 +299,7 @@
 
 그림 PDF15개는 그래프이며 이전 원고·축약본과 역할이 다릅니다. 코드·JSON·CSV·원본 실험 그래프와 최종 논문 첨부를 구분해 읽습니다.
 
-<a name="limits"></a>
+<div id="limits"></div>
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
@@ -311,7 +311,7 @@
 | **원정밀도** | 표시용 반올림 수치에서 원래 값을 복원하지 않고 입력 표를 사용합니다. |
 | **의존 파일** | 스타일 모듈·노트북·CSV/JSON·폰트 경로를 함께 준비합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a id="-이전-단계와의-변화"></a>
 

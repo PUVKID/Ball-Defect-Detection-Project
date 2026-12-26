@@ -198,7 +198,7 @@
 
 [목적](#purpose) · [기능](#features) · [입출력](#flow) · [구성](#files) · [준비](#setup) · [사용법](#usage) · [결과](#results) · [제약](#limits) · [변경](#changes)
 
-<a name="purpose"></a>
+<div id="purpose"></div>
 
 <a id="-이-단계에서-하는-일"></a>
 
@@ -208,7 +208,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 
 도구의 조건을 만족하는 것과 논문 제출·성능을 승인하는 것은 구분합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a id="-주요-기능과-처리-방식"></a>
 
@@ -221,7 +221,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 | <a id="layout18-table-22-row-3"></a> 분할 점검 | 500 영상·368 유사 그룹·154 유사 쌍, 외부 중복 0 과 내부 9~20 그룹 중복을 확인하는 조건을 포함합니다. |
 | <a id="layout18-table-22-row-4"></a> 표시·서술 | 이중 반올림, HWP 그림 해상도, 인용·사사·원고 문장을 대조합니다. |
 
-<a name="flow"></a>
+<div id="flow"></div>
 
 <a id="-입력--처리--출력"></a>
 
@@ -233,7 +233,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 | **영상별 CSV** | 지표·평균·표준편차 재계산 | 원고 표와 원정밀도 차이 |
 | **그림·서술** | 표시·해상도·문장 대조 | 주의·수정 필요·확인 범위 |
 
-<a name="files"></a>
+<div id="files"></div>
 
 <a id="-파일과-핵심-처리"></a>
 
@@ -256,7 +256,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 | :--- | :--- |
 | **[논문/4차/tools/check_review.py](../../%EB%85%BC%EB%AC%B8/4%EC%B0%A8/tools/check_review.py)** | 소스: `rows` |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a id="️-환경과-설정"></a>
 
@@ -268,7 +268,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 | <a id="layout18-table-26-row-2"></a> 입력 | audit.json·원고·결과 CSV·recalculated·container_dataset·main_findings 등 |
 | <a id="layout18-table-26-row-3"></a> 역할 | 입력 자료의 근거와 완결성을 대조 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a id="-준비와-사용-순서"></a>
 
@@ -279,7 +279,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 3. 검사 조건에서 결과 계산·분할 중복·표시 차이를 각각 구분해 읽습니다.
 4. 공개 도구에 없는 원본 근거를 준비하지 않은 상태에서는 전체 점검을 실행한 결과로 간주하지 않습니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a id="-결과를-읽는-방법"></a>
 
@@ -291,7 +291,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 
 특히 원고 그림의 이중 반올림과 HWP 내장 그림 약 96dpi, 전체 문서 렌더 확인 범위가 별도 항목으로 연결됩니다. 이 단계의 발견과 현재 원고의 상태는 직전 비교와 함께 읽습니다.
 
-<a name="limits"></a>
+<div id="limits"></div>
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
@@ -303,7 +303,7 @@ check_review.py는 10개 항목과 원고·결과 자료의 해시, 단일·반�
 | **평가 누수** | 외부 그룹 분리와 내부 train/val 그룹 중복을 별개로 확인합니다. |
 | **원고 보존** | 발견한 차이를 숨기거나 원고 숫자를 임의 수정하는 도구가 아닙니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a id="-이전-단계와의-변화"></a>
 

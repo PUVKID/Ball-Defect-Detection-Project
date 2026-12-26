@@ -223,7 +223,7 @@
 
 [목적](#purpose) · [기능](#features) · [입출력](#flow) · [구성](#files) · [준비](#setup) · [사용법](#usage) · [결과](#results) · [제약](#limits) · [변경](#changes)
 
-<a name="purpose"></a>
+<div id="purpose"></div>
 
 <a id="-이-단계에서-하는-일"></a>
 
@@ -233,7 +233,7 @@
 
 해당 차수에서 슬라이드 분할·발화 시간·자산의 무엇이 바뀌었는지는 기존 전체 비교와 도구에서 확인할 수 있습니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a id="-주요-기능과-처리-방식"></a>
 
@@ -246,7 +246,7 @@
 | **원정밀도 차트** | 검사기는 JSON 수치와 PPTX 차트의 15 유효자리 및 1·2 자리 표시를 대조합니다. |
 | **발화 대응** | 슬라이드 노트와 대본에 같은 발화문이 있는지 확인하는 경로를 포함합니다. |
 
-<a name="flow"></a>
+<div id="flow"></div>
 
 <a id="-입력--처리--출력"></a>
 
@@ -258,7 +258,7 @@
 | **슬라이드별 발화·차트** | 시간·원정밀도·노트 대응 | 발표와 대본 |
 | **로고·예시 사진** | 배치와 동봉 자산 확인 | 전달할 발표 자료 |
 
-<a name="files"></a>
+<div id="files"></div>
 
 <a id="-파일과-핵심-처리"></a>
 
@@ -282,7 +282,7 @@
 | :--- | :--- |
 | **[발표자료/1차/tools/check_presentation.py](../../%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/1%EC%B0%A8/tools/check_presentation.py)** | 소스: `check` · `read_json` |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a id="️-환경과-설정"></a>
 
@@ -294,7 +294,7 @@
 | **검사 도구** | Python·Pillow·PPTX ZIP/XML |
 | **입력 조건** | content/data·원 자료·차트·사진 manifest와 발표 파일 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a id="-읽고-활용하는-순서"></a>
 
@@ -307,7 +307,7 @@
 3. PPTX 노트와 완성 대본의 장별 발화를 확인합니다.
 4. 검사 도구를 이용하려면 입력 JSON·원자료·발표 파일의 경로를 먼저 준비합니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a id="-결과를-읽는-방법"></a>
 
@@ -319,7 +319,7 @@
 
 원정밀도 결과와 표시용 차트, 논문에 보고한 범위를 함께 읽습니다. 슬라이드 수가 늘었다고 새 연구 실험이 추가된 것은 아닙니다.
 
-<a name="limits"></a>
+<div id="limits"></div>
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
@@ -331,7 +331,7 @@
 | **도구 입력** | 공개 검사기 외에 그 차수의 content/data·근거 JSON 등이 필요합니다. |
 | **수치 해석** | Strict Acc와 mAP, 일반·잡음·반복 결과를 구분합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a id="-이전-단계와의-변화"></a>
 
