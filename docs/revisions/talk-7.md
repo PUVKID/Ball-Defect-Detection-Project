@@ -21,7 +21,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-1) · [이전 · 발표 자료 6차·파트와 비교 차트의 시각 개선](talk-6.md#user-content-reading-level-1)
 
 ### LEVEL 1 · 감사 인사에 집중하는 마지막 장
 
@@ -52,7 +52,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-2) · [이전 · 발표 자료 6차·파트와 비교 차트의 시각 개선](talk-6.md#user-content-reading-level-2)
 
 ### LEVEL 2 · 마무리 화면의 정보 우선순위
 
@@ -81,7 +81,7 @@
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-3) · [이전 · 발표 자료 6차·파트와 비교 차트의 시각 개선](talk-6.md#user-content-reading-level-3)
 
 ### LEVEL 3 · 현재 파일과 기존 연습 자료의 연결
 
@@ -110,7 +110,7 @@
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-4) · [이전 · 발표 자료 6차·파트와 비교 차트의 시각 개선](talk-6.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 마지막 슬라이드로 제한한 수정 경계
 
@@ -141,7 +141,7 @@ PPTX의 슬라이드 내용과 PDF 렌더링을 대조하며 마지막 장의 �
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/talk-7.md#user-content-reading-level-5) · [이전 · 발표 자료 6차·파트와 비교 차트의 시각 개선](talk-6.md#user-content-reading-level-5)
 
 ### LEVEL 5 · 패키지 차이와 연구 근거의 불변성
 
