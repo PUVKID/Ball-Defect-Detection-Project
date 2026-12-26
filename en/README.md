@@ -713,7 +713,7 @@ Separate filter-comparison photos from explanations and reorganize a 20-slide·6
 
 | Component | Content |
 | :--- | :--- |
-| **Photo explanations** | Distribute filter comparisons across slides 4~9 and separate noise 40/80 input examples on slides 14~15. |
+| **Photo explanations** | Distribute filter comparisons across slides 4–9 and separate noise 40/80 input examples on slides 14–15. |
 | **Timing and conclusion** | Allocate speech time to all 20 slides and close with thanks/Q&A. |
 | **Full-precision charts** | The checker compares JSON values against 15 significant digits in PPTX charts and their 1/2-decimal display settings. |
 | **Speech correspondence** | Includes a workflow checking that slide notes and the script contain the same spoken text. |
