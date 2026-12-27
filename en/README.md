@@ -209,6 +209,11 @@ The notebook also includes a separate experiment assigning OK/NG through directi
 | **Repeated experiments** | Multiple seeds, cross-validation, and near-duplicate image grouping |
 | **Visualization** | CSV/JSON summaries, confusion matrices, filter graphs, and GPU-use records |
 
+![Flow diagram · Images and YOLO labels → Original or image filter → YOLO ball detection → Object-detection mAP and Strict Acc → Select central component region → Directional count rules → OK / NG](../docs/images/portfolio-flow/42824eb453be5863.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[Images and YOLO labels] --> B[Original or image filter]
@@ -222,6 +227,8 @@ flowchart LR
     H --> G
     H --> I
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 
