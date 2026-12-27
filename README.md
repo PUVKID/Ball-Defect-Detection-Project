@@ -111,7 +111,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 
 수치는 연구 원고에 보고된 값입니다.
 
-- 단일 실행 Gamma mAP50-95 96.70%와 원본 96.53%를 보고합니다. Strict Acc는 별도 중심 일치 규칙의 지표입니다.
+- 단일 실행 Gamma mAP50-95 96.70%와 원본 96.53%를 보고합니다. Strict Acc는 별도 중심 일치 규칙의 지표입니다. 일반 영상의 시드 42에서 Strict Acc 기준을 충족한 영상은 원본 474장(94.8%), Invert+CLAHE 490장(98.0%)으로, 각각 500장을 평가했습니다. Strict Acc는 라벨이 있는 모든 볼을 중심 거리 기준으로 짝지었고 추가 검출이 없는 영상의 비율입니다. 같은 비교의 mAP50-95는 원본 96.53%, Invert+CLAHE 95.75%였습니다. 필터의 순위는 어떤 지표를 보는지에 따라 달라집니다.
 - 필터·잡음 조건마다 재학습했으며, 일부 대표 조건을 세 시드로 반복 비교했습니다. 내부 학습·검증 분할에는 유사 그룹 중복이 남아 있습니다.
 
 **자료별 안내:** [최종 연구코드](docs/versions/stage-1.md) · [논문/4차](docs/versions/stage-2.md) · [발표자료/1차](docs/versions/stage-3.md) · [발표자료/2차](docs/versions/stage-4.md) · [발표자료/3차](docs/versions/stage-5.md) · [최종 원고](docs/versions/stage-6.md) · [전체 기록](docs/VERSIONS.md)

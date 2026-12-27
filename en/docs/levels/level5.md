@@ -16,7 +16,7 @@ The correction notice records three displayed rounding values and a repeated par
 
 Review duplicate groups across splits and evaluate noise levels separately.
 
-A gain averaged over the dataset can conceal failures on the smallest objects.
+For the normal-image condition with seed 42, 474 of 500 unfiltered images (94.8%) and 490 of 500 Invert+CLAHE images (98.0%) passed Strict Acc. An image passes when all labeled ball centers are matched and there are no extra detections. In the same comparison, mAP50–95 was 96.53% for the unfiltered images and 95.75% for Invert+CLAHE. The two metrics rank these conditions differently. A gain averaged over the dataset can conceal failures on the smallest objects.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 

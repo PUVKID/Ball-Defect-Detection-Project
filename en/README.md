@@ -117,7 +117,7 @@ The complete final 5-page manuscript remains local and is not public. Change des
 
 Values are those reported in the research manuscript.
 
-- The single-run Gamma mAP50-95 is 96.70%, versus 96.53% for the original. Strict Acc uses a separate center-matching rule.
+- The single-run Gamma mAP50-95 is 96.70%, versus 96.53% for the original. Strict Acc uses a separate center-matching rule. For the normal-image condition with seed 42, 474 of 500 unfiltered images (94.8%) and 490 of 500 Invert+CLAHE images (98.0%) passed Strict Acc. An image passes when all labeled ball centers are matched and there are no extra detections. In the same comparison, mAP50–95 was 96.53% for the unfiltered images and 95.75% for Invert+CLAHE. The two metrics rank these conditions differently.
 - Models were retrained for each filter/noise condition; selected representative conditions were repeated with three seeds. Similar-group overlap remains in internal training/validation splits.
 
 **Materials:** [Final research code (Korean source)](../docs/versions/stage-1.md) · [Paper/Revision 4 (Korean source)](../docs/versions/stage-2.md) · [Presentation/Revision 1 (Korean source)](../docs/versions/stage-3.md) · [Presentation/Revision 2 (Korean source)](../docs/versions/stage-4.md) · [Presentation/Revision 3 (Korean source)](../docs/versions/stage-5.md) · [Final manuscript (Korean source)](../docs/versions/stage-6.md) · [Complete history (Korean source)](../docs/VERSIONS.md)

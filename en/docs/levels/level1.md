@@ -10,7 +10,7 @@
 
 ## Follow a ball from image to decision
 
-YOLOv8n locates small balls in an image. The workflow compares preprocessing filters, then the final notebook also evaluates a separate layout or count rule. Finding a ball and deciding whether a layout meets the rule are different steps.
+YOLOv8n locates small balls in an image. The workflow compares preprocessing filters, then the final notebook also evaluates a separate layout or count rule. Finding a ball and deciding whether a layout meets the rule are different steps. For the normal-image condition with seed 42, 474 of 500 unfiltered images (94.8%) and 490 of 500 Invert+CLAHE images (98.0%) passed Strict Acc. An image passes when all labeled ball centers are matched and there are no extra detections.
 
 | If you are reading… | Start with… |
 | --- | --- |
