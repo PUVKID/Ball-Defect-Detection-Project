@@ -24,7 +24,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/code-final.md#user-content-reading-level-1)
+[같은 수준 영어로 읽기](../../en/docs/revisions/code-final.md#user-content-reading-level-1)
 
 <a id="semantic-local-code-final-level-1"></a>
 
@@ -66,7 +66,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/code-final.md#user-content-reading-level-2)
+[같은 수준 영어로 읽기](../../en/docs/revisions/code-final.md#user-content-reading-level-2)
 
 <a id="semantic-local-code-final-level-2"></a>
 
@@ -104,7 +104,7 @@
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/code-final.md#user-content-reading-level-3)
+[같은 수준 영어로 읽기](../../en/docs/revisions/code-final.md#user-content-reading-level-3)
 
 <a id="semantic-local-code-final-level-3"></a>
 
@@ -146,7 +146,7 @@
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/code-final.md#user-content-reading-level-4)
+[같은 수준 영어로 읽기](../../en/docs/revisions/code-final.md#user-content-reading-level-4)
 
 <a id="semantic-local-code-final-level-4"></a>
 
@@ -184,7 +184,7 @@
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/code-final.md#user-content-reading-level-5)
+[같은 수준 영어로 읽기](../../en/docs/revisions/code-final.md#user-content-reading-level-5)
 
 <a id="semantic-local-code-final-level-5"></a>
 
