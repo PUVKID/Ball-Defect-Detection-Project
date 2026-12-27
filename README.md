@@ -199,7 +199,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 | **반복 실험** | 다중 시드, 교차검증, 근접 중복 이미지 묶음 처리 |
 | **결과 시각화** | CSV·JSON 요약, 혼동행렬, 필터별 그래프, GPU 사용 기록 |
 
-![흐름도 · 영상과 YOLO 라벨 → 원본 또는 영상 필터 → YOLO 볼 검출 → 객체 검출 mAP·Strict Acc → 중앙 부품 영역 선택 → 방향별 개수 규칙 → OK / NG](docs/images/portfolio-flow/26a87e8d7af18432.png)
+![흐름도 구성 요소: 영상과 YOLO 라벨, 원본 또는 영상 필터, YOLO 볼 검출, 객체 검출 mAP·Strict Acc, 중앙 부품 영역 선택, 방향별 개수 규칙, OK / NG](docs/images/portfolio-flow/26a87e8d7af18432.png)
 
 <details>
 <summary>Mermaid 원문</summary>
