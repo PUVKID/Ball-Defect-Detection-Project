@@ -158,7 +158,7 @@ YOLOv8n 기반 볼 객체 검출에서 단일·복합 전처리 필터의 성능
 | **최종 발표 · 볼 검출** | [PPTX 다운로드](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EC%B5%9C%EC%A2%85/%EC%B6%94%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C_10%EB%B6%84%EB%B0%9C%ED%91%9C.pptx) |
 | **완성 대본·볼 검출 발표 4차** | [TXT 다운로드](%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/4%EC%B0%A8/10%EB%B6%84_%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C_%EB%B0%9C%ED%91%9C%EB%8C%80%EB%B3%B8.txt) |
 
-[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
+[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 <div id="️-차수별-프로젝트-안내"></div>
 
